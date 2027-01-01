@@ -87,11 +87,11 @@ Now whatever you picked is hidden as the page loads, and uBlock Origin picks up 
 
 ## Lists by other people
 
-These jobs are already done well by others, who keep their lists up to date. Nothing from them is copied here, so you subscribe to them directly and get their updates straight from them.
+These jobs already have good lists made by others. Nothing from them is copied here, so you subscribe to them directly and get their updates straight from them.
 
 * [AiSList for uBlock Origin](https://github.com/nmknm/ublock-aislist): hides YouTube channels that use AI voices, scripts or pictures, from a list of over 90,000 channels. Use it with `block_ai_videos`, which only catches the videos that admit it.
 * [AI uBlock Origin Blacklist](https://github.com/alvi-se/ai-ublock-blacklist): stops you from opening AI content farms, whichever search engine you came from. They still show up in the results.
-* [Huge AI Blocklist](https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist): hides sites full of AI pictures from Google, DuckDuckGo and Bing.
+* [Huge AI Blocklist](https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist): hides sites full of AI pictures from Google, DuckDuckGo and Bing. It was last updated in October 2025, so it misses newer sites.
 
 To add them:
 
