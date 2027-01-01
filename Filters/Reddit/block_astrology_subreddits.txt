@@ -1,0 +1,71 @@
+! Title: Reddit: Block Star Sign and Astrology Sub-Reddits
+! Description: Hides posts about star signs, astrology, tarot, manifesting and personality types in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="astrolog" i]), .thing[data-subreddit*="astrolog" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="zodiac" i]:not([subreddit-prefixed-name*="zodiackiller" i])), .thing[data-subreddit*="zodiac" i]:not([data-subreddit*="zodiackiller" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="horoscope" i]), .thing[data-subreddit*="horoscope" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="birthchart" i]), .thing[data-subreddit*="birthchart" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="sagittarius" i]), .thing[data-subreddit*="sagittarius" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="capricorn" i]), .thing[data-subreddit*="capricorn" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="aquarius" i]), .thing[data-subreddit*="aquarius" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="pisces" i]), .thing[data-subreddit*="pisces" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="virgo" i]), .thing[data-subreddit*="virgo" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="taurus" i]:not([subreddit-prefixed-name*="ford" i])), .thing[data-subreddit*="taurus" i]:not([data-subreddit*="ford" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="tarot" i]), .thing[data-subreddit*="tarot" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="manifestation" i]), .thing[data-subreddit*="manifestation" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Star signs. Gemini is left out of the patterns above, since it would also catch Google Gemini.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/sagsavages" i]), .thing[data-subreddit="sagsavages" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Geminis" i]), .thing[data-subreddit="Geminis" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Scorpio" i]), .thing[data-subreddit="Scorpio" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Scorpios" i]), .thing[data-subreddit="Scorpios" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Aries" i]), .thing[data-subreddit="Aries" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Leos" i]), .thing[data-subreddit="Leos" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Libra" i]), .thing[data-subreddit="Libra" i]
+
+! Manifesting, spirituality and the occult
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/lawofattraction" i]), .thing[data-subreddit="lawofattraction" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NevilleGoddard" i]), .thing[data-subreddit="NevilleGoddard" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Subliminal" i]), .thing[data-subreddit="Subliminal" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AstralProjection" i]), .thing[data-subreddit="AstralProjection" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Psychic" i]), .thing[data-subreddit="Psychic" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/psychics" i]), .thing[data-subreddit="psychics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/spirituality" i]), .thing[data-subreddit="spirituality" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/spiritual" i]), .thing[data-subreddit="spiritual" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/starseeds" i]), .thing[data-subreddit="starseeds" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/awakened" i]), .thing[data-subreddit="awakened" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/reiki" i]), .thing[data-subreddit="reiki" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Chakras" i]), .thing[data-subreddit="Chakras" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Crystals" i]), .thing[data-subreddit="Crystals" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/numerology" i]), .thing[data-subreddit="numerology" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/humandesign" i]), .thing[data-subreddit="humandesign" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/twinflames" i]), .thing[data-subreddit="twinflames" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/occult" i]), .thing[data-subreddit="occult" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/witchcraft" i]), .thing[data-subreddit="witchcraft" i]
+
+! Personality types
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/mbti" i]), .thing[data-subreddit="mbti" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Enneagram" i]), .thing[data-subreddit="Enneagram" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/infj" i]), .thing[data-subreddit="infj" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/infp" i]), .thing[data-subreddit="infp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/intj" i]), .thing[data-subreddit="intj" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/INTP" i]), .thing[data-subreddit="INTP" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ENFP" i]), .thing[data-subreddit="ENFP" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/entp" i]), .thing[data-subreddit="entp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/istj" i]), .thing[data-subreddit="istj" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/isfj" i]), .thing[data-subreddit="isfj" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/estp" i]), .thing[data-subreddit="estp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/esfp" i]), .thing[data-subreddit="esfp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/enfj" i]), .thing[data-subreddit="enfj" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/entj" i]), .thing[data-subreddit="entj" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/istp" i]), .thing[data-subreddit="istp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/isfp" i]), .thing[data-subreddit="isfp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/estj" i]), .thing[data-subreddit="estj" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/esfj" i]), .thing[data-subreddit="esfj" i]
