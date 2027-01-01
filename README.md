@@ -12,6 +12,7 @@ Filter lists for uBlock Origin that hide posts, videos and clutter you don't wan
 ### Any site
 
 * [block_sign_in_popups](Filters/Popups/block_sign_in_popups.txt): the "Sign in with Google" popup on every site, and the sign-up walls on LinkedIn, X, Pinterest, Quora and Stack Overflow.
+* [block_indian_sites](Filters/Web/block_indian_sites.txt): Indian websites, forums and language pages. It hides them from Google, Bing, DuckDuckGo, Brave, Startpage and Ecosia results, and stops them from opening. It covers every address that ends in .in, plus about 300 more sites.
 
 ### Reddit
 
@@ -72,6 +73,7 @@ These hide clutter on any subreddit:
 
 * [block_blue_check_replies](Filters/X/block_blue_check_replies.txt): replies from accounts that pay for a blue check.
 * [block_grok](Filters/X/block_grok.txt): Grok buttons and prompts.
+* [block_indian_posts](Filters/X/block_indian_posts.txt): posts, replies and trends in Hindi and other Indian languages.
 
 ## Install
 
@@ -93,6 +95,8 @@ Now whatever you picked is hidden as the page loads, and uBlock Origin picks up 
 * The NSFW list hides everything Reddit marks NSFW, and that includes posts that aren't porn.
 * The YouTube lists read titles, so they miss a video that doesn't say what it is, and sometimes hide one that only mentions the word.
 * The YouTube, Google, Amazon, Steam and X lists look for English words in a few places, so parts of them won't work in other languages.
+* With the Indian sites list on, opening a blocked site shows uBlock Origin's warning page. Click "Proceed" there if you want to go to it anyway.
+* The Indian sites list blocks GeeksforGeeks, TutorialsPoint and other coding and tech sites from India. To keep those, use your own copy of the list and delete the three lines under "Tech and coding".
 * The sign-in popup list leaves the "Sign in with Google" buttons on login pages alone, so you can still log in with them.
 * Chrome and some browsers based on it can show Google's sign-in popup as part of the browser, where no filter can reach it. Turn that off in the site settings under "Third-party sign-in", or whatever your browser calls it.
 
@@ -139,6 +143,7 @@ To keep a list as it is and only let one subreddit back in, add its line to "My 
 
 ```text
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Popups/block_sign_in_popups.txt
+https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Web/block_indian_sites.txt
 ```
 
 ### Reddit addresses
@@ -208,6 +213,7 @@ https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/S
 ```text
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/X/block_blue_check_replies.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/X/block_grok.txt
+https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/X/block_indian_posts.txt
 ```
 
 ## More

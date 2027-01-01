@@ -2,6 +2,14 @@
 
 Format: [Better Changelogs](https://github.com/NullAngst/Better_Changelogs)
 
+## 2027.01.01 - Indian websites list, Indian language posts on X
+
+* Added a list that hides Indian websites, forums and language pages from search results and stops them from opening. It covers every .in address and about 300 more sites, on Google, Bing, DuckDuckGo, Brave, Startpage and Ecosia.
+* Added a list that hides posts, replies and trends in Indian languages on X.
+* Changed the Indian list for Reddit to also hide posts with an Indian script in the title, in any subreddit.
+
+Why: The Reddit and YouTube lists did nothing about search results or the rest of the web.
+
 ## 2027.01.01 - Indian videos list for YouTube
 
 * Added a list that hides Indian videos and channels on YouTube, in search, on the home page and next to a video. It goes by the script, by Hindi written in English letters, and by words in the title or channel name.
