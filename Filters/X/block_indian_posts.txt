@@ -1,0 +1,17 @@
+! Title: X: Block Indian Language Posts
+! Description: Hides posts, replies and trends in Hindi and other Indian languages on X
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! X marks every post with its language, and that includes Hindi written in English letters.
+! Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada, Malayalam, Punjabi, Odia and
+! Assamese.
+x.com,twitter.com##[data-testid="cellInnerDiv"]:has(article :is([lang="hi"], [lang="bn"], [lang="mr"], [lang="te"], [lang="ta"], [lang="gu"], [lang="kn"], [lang="ml"], [lang="pa"], [lang="or"], [lang="as"]))
+
+! Anything with an Indian script in it, including the name of the person posting
+x.com,twitter.com##[data-testid="cellInnerDiv"]:has(article):has-text(/[\u0900-\u0D7F]{2}/)
+x.com,twitter.com##[data-testid="trend"]:has-text(/[\u0900-\u0D7F]{2}/)
+
+! The newer page layout
+x.com,twitter.com##[data-navigation-stop]:has(> article :is([lang="hi"], [lang="bn"], [lang="mr"], [lang="te"], [lang="ta"], [lang="gu"], [lang="kn"], [lang="ml"], [lang="pa"], [lang="or"], [lang="as"]))
+x.com,twitter.com##[data-navigation-stop]:has(> article):has-text(/[\u0900-\u0D7F]{2}/)

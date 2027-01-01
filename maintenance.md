@@ -9,6 +9,7 @@ Last checked: not yet
 * The page layout of every site, which all the rules depend on. When a site renames an element, the list for it stops hiding things. YouTube, Google and X change most often.
 * New Reddit puts each post in an `article` with a `shreddit-post` inside, and the name is in `subreddit-prefixed-name`. Old Reddit uses `.thing` with `data-subreddit`. Every subreddit list in `Filters/Reddit` breaks if these change.
 * The subreddit names. Subreddits get renamed, banned and replaced. A dead name does no harm, but its replacement gets through. The AI, streamer, war and gacha lists age fastest.
+* The layout of each search engine, for `Filters/Web/block_indian_sites.txt`. If one changes, that search engine shows Indian sites again, and the rest keep working.
 * The `accounts.google.com/gsi/iframe` address in `Filters/Popups/block_sign_in_popups.txt`. If Google moves the popup, it comes back on every site.
 * Products that get renamed, like Rufus on Amazon or AI Overviews on Google.
 * The addresses in `README.md`. They break if a file, a folder or the branch is renamed, and everyone subscribed stops getting updates.
@@ -28,13 +29,15 @@ Last checked: not yet
 10. Search YouTube for "nirvana tutorial job". The videos with titles in Odia should be gone, and the guitar lessons should still be there.
 11. Search Google for "how do heat pumps work". There should be no AI Overview, and the normal results should all be there.
 12. Search Google for "living room ideas". There should be no Pinterest results.
-13. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
-14. Open the Steam page of a game you know discloses AI. The title should be red.
-15. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
-16. Sign out of Stack Overflow and open https://stackoverflow.com with the sign-in popup list on. No Google popup should appear in the corner.
-17. Open the login page there. The Google login button should still show up and work.
-18. Open each project and each raw address under "Lists by other people" in `README.md`. The address should show a plain text list, and the project should still be getting updates. Huge AI Blocklist had none between October 2025 and December 2026, so replace it if you find a newer one. If an address is dead, remove it.
-19. Change the "Last checked" date at the top.
+13. Search for "linked list in java" on the search engine you use, with the Indian sites list on. GeeksforGeeks and TutorialsPoint should be gone, and Stack Overflow or W3Schools should still be there.
+14. Open https://www.ndtv.com. You should get uBlock Origin's warning page.
+15. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
+16. Open the Steam page of a game you know discloses AI. The title should be red.
+17. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
+18. Sign out of Stack Overflow and open https://stackoverflow.com with the sign-in popup list on. No Google popup should appear in the corner.
+19. Open the login page there. The Google login button should still show up and work.
+20. Open each project and each raw address under "Lists by other people" in `README.md`. The address should show a plain text list, and the project should still be getting updates. Huge AI Blocklist had none between October 2025 and December 2026, so replace it if you find a newer one. If an address is dead, remove it.
+21. Change the "Last checked" date at the top.
 
 ## If something is wrong
 
@@ -44,6 +47,7 @@ Last checked: not yet
 * One subreddit gets through: check its spelling on Reddit, then add or fix its line.
 * A subreddit is hidden that shouldn't be: delete its line. If a word in its name caught it, add it to a `:not(...)` the way passport is in the "sports" rule.
 * A post or video is wrongly hidden by a title rule: a keyword is too broad. Remove it, or put `\b` on both sides so it only matches as a whole word.
+* One search engine shows blocked sites again: look up the new names in [uBlacklist's layouts](https://github.com/ublacklist/builtin/tree/main/serpinfo), which get updated often, and put them in the first part of every search line in `Filters/Web/block_indian_sites.txt`.
 * A raw address gives a 404: a file moved. Put it back where it was, since people are subscribed to the old address.
 
 ## When you change something
