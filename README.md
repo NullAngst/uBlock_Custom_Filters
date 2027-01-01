@@ -33,7 +33,8 @@ Filter lists for uBlock Origin that hide posts, videos and clutter you don't wan
 * [block_nsfw_thirst_subreddits](Filters/Reddit/block_nsfw_thirst_subreddits.txt): everything marked NSFW, plus thirst-trap subreddits.
 * [block_sports_subreddits](Filters/Reddit/block_sports_subreddits.txt): sports, leagues, teams, city sports, betting, fantasy leagues and trading cards.
 * [block_ai_subreddits](Filters/Reddit/block_ai_subreddits.txt): AI, including the subreddits that make fun of it, since those mostly repost it.
-* [block_indian_subreddits](Filters/Reddit/block_indian_subreddits.txt): India. This one also reads post titles, so it hides any post that mentions India, Bollywood or a big Indian city.
+* [block_indian_subreddits](Filters/Reddit/block_indian_subreddits.txt): India. This one also reads post titles, so it hides any post that mentions India, Bollywood, a big Indian city or a big Indian language.
+* [block_filipino_subreddits](Filters/Reddit/block_filipino_subreddits.txt): the Philippines, including nearly any subreddit with PH at the start or end of its name.
 * [block_astrology_subreddits](Filters/Reddit/block_astrology_subreddits.txt): star signs, astrology, tarot, manifesting and personality types like MBTI.
 * [block_lgbt_subreddits](Filters/Reddit/block_lgbt_subreddits.txt): LGBT subreddits.
 * [block_us_places_subreddits](Filters/Reddit/block_us_places_subreddits.txt): US states and cities. Delete the lines for where you live if you still want those.
@@ -86,7 +87,7 @@ Now whatever you picked is hidden as the page loads, and uBlock Origin picks up 
 
 * A blocked subreddit's own page looks empty too, because its posts are hidden there as well.
 * The Reddit lists hide by subreddit, so a post about politics in r/pics still shows. Only the Indian list reads titles.
-* Some Reddit lists match words in the subreddit's name. The sports list hides anything with "sports" or "football" in it, which also catches r/esports and r/sportscars, and the meme list hides anything with "meme" or "circlejerk" in it.
+* Some Reddit lists match words in the subreddit's name. The sports list hides anything with "sports" or "football" in it, which also catches r/esports and r/sportscars, the meme list hides anything with "meme" or "circlejerk" in it, and the AI list hides anything that starts or ends with AI in capitals.
 * With every Reddit topic list on, about half of the popular feed is gone, so Reddit has to load more pages to fill the screen.
 * The NSFW list hides everything Reddit marks NSFW, and that includes posts that aren't porn.
 * The YouTube lists read titles, so they miss a video that doesn't say what it is, and sometimes hide one that only mentions the word.
@@ -161,6 +162,7 @@ https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/R
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_sports_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_ai_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_indian_subreddits.txt
+https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_filipino_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_astrology_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_lgbt_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_us_places_subreddits.txt

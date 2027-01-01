@@ -5,6 +5,7 @@
 
 ! Name patterns, any capitalization.
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="kpop" i]), .thing[data-subreddit*="kpop" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/kdrama" i]:not([subreddit-prefixed-name*="kdramaf" i])), .thing[data-subreddit^="kdrama" i]:not([data-subreddit*="kdramaf" i])
 
 ! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
 ! To stop hiding a subreddit, delete its line. To add one, copy a line and change
@@ -32,7 +33,19 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NMIXX" i]), .th
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LOONA" i]), .thing[data-subreddit="LOONA" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GFRIEND" i]), .thing[data-subreddit="GFRIEND" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/mamamoo" i]), .thing[data-subreddit="mamamoo" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/illit" i]), .thing[data-subreddit="illit" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AHYEON" i]), .thing[data-subreddit="AHYEON" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/btsthoughts" i]), .thing[data-subreddit="btsthoughts" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/katseyeneutral" i]), .thing[data-subreddit="katseyeneutral" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Lalisa" i]), .thing[data-subreddit="Lalisa" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Loona_Cult" i]), .thing[data-subreddit="Loona_Cult" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SakuraMiyawaki" i]), .thing[data-subreddit="SakuraMiyawaki" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Twice_Hotties" i]), .thing[data-subreddit="Twice_Hotties" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/YunjinHuh" i]), .thing[data-subreddit="YunjinHuh" i]
 
 ! General
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/koreanvariety" i]), .thing[data-subreddit="koreanvariety" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/kpoopheads" i]), .thing[data-subreddit="kpoopheads" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/okaybuddydemonhunters" i]), .thing[data-subreddit="okaybuddydemonhunters" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/KoreaGirls" i]), .thing[data-subreddit="KoreaGirls" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/KoreanSexy" i]), .thing[data-subreddit="KoreanSexy" i]

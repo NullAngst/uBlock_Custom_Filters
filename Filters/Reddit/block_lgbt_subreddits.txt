@@ -13,6 +13,13 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="transgender" i])
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/gay" i]:not([subreddit-prefixed-name*="gaylord" i])), .thing[data-subreddit^="gay" i]:not([data-subreddit*="gaylord" i])
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="askgay" i]), .thing[data-subreddit*="askgay" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="femboy" i]), .thing[data-subreddit*="femboy" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/traa" i]:not([subreddit-prefixed-name*="traadust" i], [subreddit-prefixed-name*="traandw" i])), .thing[data-subreddit^="traa" i]:not([data-subreddit*="traadust" i], [data-subreddit*="traandw" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="ansbian" i]), .thing[data-subreddit*="ansbian" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="queer" i]:not([subreddit-prefixed-name*="queereye" i])), .thing[data-subreddit*="queer" i]:not([data-subreddit*="queereye" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="sapphic" i]), .thing[data-subreddit*="sapphic" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="crossdress" i]), .thing[data-subreddit*="crossdress" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/mtf" i]), .thing[data-subreddit^="mtf" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/ftm" i]:not([subreddit-prefixed-name*="ftmi" i])), .thing[data-subreddit^="ftm" i]:not([data-subreddit*="ftmi" i])
 
 ! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
 ! To stop hiding a subreddit, delete its line. To add one, copy a line and change
@@ -20,33 +27,51 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="femboy" i]), .th
 
 ! General
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ainbow" i]), .thing[data-subreddit="ainbow" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/queer" i]), .thing[data-subreddit="queer" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/QueerTheory" i]), .thing[data-subreddit="QueerTheory" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AreTheStraightsOK" i]), .thing[data-subreddit="AreTheStraightsOK" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SapphoAndHerFriend" i]), .thing[data-subreddit="SapphoAndHerFriend" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/grindr" i]), .thing[data-subreddit="grindr" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AccidentalAlly" i]), .thing[data-subreddit="AccidentalAlly" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/comingout" i]), .thing[data-subreddit="comingout" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/askGSM" i]), .thing[data-subreddit="askGSM" i]
 
 ! Gay and bi
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/bi_irl" i]), .thing[data-subreddit="bi_irl" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ThaiGL" i]), .thing[data-subreddit="ThaiGL" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/bromance" i]), .thing[data-subreddit="bromance" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TotallyStraight" i]), .thing[data-subreddit="TotallyStraight" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GatekeepingYuri" i]), .thing[data-subreddit="GatekeepingYuri" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SuddenlyGay" i]), .thing[data-subreddit="SuddenlyGay" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/bibros" i]), .thing[data-subreddit="bibros" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Chasers" i]), .thing[data-subreddit="Chasers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/lolgrindr" i]), .thing[data-subreddit="lolgrindr" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TopsAndBottoms" i]), .thing[data-subreddit="TopsAndBottoms" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Lesbients" i]), .thing[data-subreddit="Lesbients" i]
 
 ! Trans and nonbinary
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/trans" i]), .thing[data-subreddit="trans" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MtF" i]), .thing[data-subreddit="MtF" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ftm" i]), .thing[data-subreddit="ftm" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transtimelines" i]), .thing[data-subreddit="transtimelines" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TransLater" i]), .thing[data-subreddit="TransLater" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transadorable" i]), .thing[data-subreddit="transadorable" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transpositive" i]), .thing[data-subreddit="transpositive" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/mypartneristrans" i]), .thing[data-subreddit="mypartneristrans" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/egg_irl" i]), .thing[data-subreddit="egg_irl" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/traaaaaaannnnnnnnnns" i]), .thing[data-subreddit="traaaaaaannnnnnnnnns" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/traaaaaaannnnnnnnnns2" i]), .thing[data-subreddit="traaaaaaannnnnnnnnns2" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NonBinary" i]), .thing[data-subreddit="NonBinary" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/genderqueer" i]), .thing[data-subreddit="genderqueer" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/genderfluid" i]), .thing[data-subreddit="genderfluid" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TransDIY" i]), .thing[data-subreddit="TransDIY" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transvoice" i]), .thing[data-subreddit="transvoice" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TransSupport" i]), .thing[data-subreddit="TransSupport" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transplace" i]), .thing[data-subreddit="transplace" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/StraightTransGirls" i]), .thing[data-subreddit="StraightTransGirls" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transpassing" i]), .thing[data-subreddit="transpassing" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TransMasc" i]), .thing[data-subreddit="TransMasc" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PuppygirlSFW" i]), .thing[data-subreddit="PuppygirlSFW" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/F1NN5TER" i]), .thing[data-subreddit="F1NN5TER" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TransyTalk" i]), .thing[data-subreddit="TransyTalk" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TransSpace" i]), .thing[data-subreddit="TransSpace" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/agender" i]), .thing[data-subreddit="agender" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transfashionadvice" i]), .thing[data-subreddit="transfashionadvice" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/transgamers" i]), .thing[data-subreddit="transgamers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/androgyny" i]), .thing[data-subreddit="androgyny" i]
 
 ! Asexual and aromantic
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aromantic" i]), .thing[data-subreddit="aromantic" i]
@@ -55,4 +80,7 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aaaaaaacccccccc
 ! Femboys and crossdressing
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/feminineboys" i]), .thing[data-subreddit="feminineboys" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/boykisser" i]), .thing[data-subreddit="boykisser" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/crossdressing" i]), .thing[data-subreddit="crossdressing" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RoleReversal" i]), .thing[data-subreddit="RoleReversal" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/femyiff" i]), .thing[data-subreddit="femyiff" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SissyGermany" i]), .thing[data-subreddit="SissyGermany" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PupPlay" i]), .thing[data-subreddit="PupPlay" i]
