@@ -1,6 +1,6 @@
 # uBlock_Custom_Filters
 
-Filter lists for uBlock Origin that hide posts, videos and clutter you don't want to see, for anyone who wants whole topics gone from their feed. They cover Reddit, YouTube, Google, Amazon, Steam and X, and you can use any mix of them.
+Filter lists for uBlock Origin that hide posts, videos and clutter you don't want to see, for anyone who wants whole topics gone from their feed. They cover Reddit, YouTube, Google, Amazon, Steam and X, plus sign-in popups on any site, and you can use any mix of them.
 
 ## What you need
 
@@ -8,6 +8,10 @@ Filter lists for uBlock Origin that hide posts, videos and clutter you don't wan
 * The website open in that browser, since the lists do nothing in the Reddit, YouTube, Amazon, Steam or X apps
 
 ## The lists
+
+### Any site
+
+* [block_sign_in_popups](Filters/Popups/block_sign_in_popups.txt): the "Sign in with Google" popup on every site, and the sign-up walls on LinkedIn, X, Pinterest, Quora and Stack Overflow.
 
 ### Reddit
 
@@ -84,6 +88,8 @@ Now whatever you picked is hidden as the page loads, and uBlock Origin picks up 
 * The NSFW list hides everything Reddit marks NSFW, and that includes posts that aren't porn.
 * The YouTube lists read titles, so they miss a video that doesn't say what it is, and sometimes hide one that only mentions the word.
 * The YouTube, Google, Amazon, Steam and X lists look for English words in a few places, so parts of them won't work in other languages.
+* The sign-in popup list leaves the "Sign in with Google" buttons on login pages alone, so you can still log in with them.
+* Chrome and some browsers based on it can show Google's sign-in popup as part of the browser, where no filter can reach it. Turn that off in the site settings under "Third-party sign-in", or whatever your browser calls it.
 
 ## Lists by other people
 
@@ -123,6 +129,12 @@ You can't edit a list you subscribed to, so copy it into the "My filters" tab an
 To keep a list as it is and only let one subreddit back in, add its line to "My filters" with `#@#` in place of `##`. That works for subreddits that have their own line.
 
 ## Addresses
+
+### Any site addresses
+
+```text
+https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Popups/block_sign_in_popups.txt
+```
 
 ### Reddit addresses
 

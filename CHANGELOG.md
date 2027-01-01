@@ -2,6 +2,13 @@
 
 Format: [Better Changelogs](https://github.com/NullAngst/Better_Changelogs)
 
+## 2026.12.31 - Sign-in popup list
+
+* Added a list that blocks the "Sign in with Google" popup on every site, and the one from Yandex.
+* Added sign-up walls and banners on LinkedIn, X, Pinterest, Quora and Stack Overflow to the same list.
+
+Why: The Google popup shows up on a huge number of sites and covers part of the page.
+
 ## 2026.12.31 - Filter lists for Reddit, YouTube, Google, Amazon, Steam and X
 
 * Added 21 Reddit topic lists: US politics, US news, world news, war, celebrities, streamers, influencer snark, relationship stories, rage bait, gore and fights, crypto and stocks, gacha games, anime, K-pop, memes, NSFW, sports, AI, India, US places and world places.
