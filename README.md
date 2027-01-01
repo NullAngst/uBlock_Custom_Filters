@@ -40,7 +40,7 @@ Filter lists for uBlock Origin that hide posts, videos and clutter you don't wan
 These hide clutter on any subreddit:
 
 * [block_promoted_posts](Filters/Reddit/block_promoted_posts.txt): ads in feeds and comments.
-* [block_suggested_posts](Filters/Reddit/block_suggested_posts.txt): "Because you've shown interest in" posts and suggested communities.
+* [block_suggested_posts](Filters/Reddit/block_suggested_posts.txt): "Because you've shown interest in" posts and suggested communities. The posts part only works on your home feed while you're signed in, since the popular feed is nothing but suggestions.
 * [hide_extras](Filters/Reddit/hide_extras.txt): Reddit Answers, games, awards and "open in app" nags.
 
 ### YouTube
@@ -85,6 +85,7 @@ Now whatever you picked is hidden as the page loads, and uBlock Origin picks up 
 * A blocked subreddit's own page looks empty too, because its posts are hidden there as well.
 * The Reddit lists hide by subreddit, so a post about politics in r/pics still shows. Only the Indian list reads titles.
 * Some Reddit lists match words in the subreddit's name. The sports list hides anything with "sports" or "football" in it, which also catches r/esports and r/sportscars, and the meme list hides anything with "meme" or "circlejerk" in it.
+* With every Reddit topic list on, about half of the popular feed is gone, so Reddit has to load more pages to fill the screen.
 * The NSFW list hides everything Reddit marks NSFW, and that includes posts that aren't porn.
 * The YouTube lists read titles, so they miss a video that doesn't say what it is, and sometimes hide one that only mentions the word.
 * The YouTube, Google, Amazon, Steam and X lists look for English words in a few places, so parts of them won't work in other languages.

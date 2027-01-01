@@ -4,7 +4,7 @@
 ! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
 
 ! Feed, new Reddit. The second line also removes the divider under the ad.
-reddit.com##shreddit-ad-post, article:has(> shreddit-ad-post), article:has(shreddit-post:is([promoted], [is-promoted]))
+reddit.com##shreddit-ad-post, article:has(> shreddit-ad-post), article:has(shreddit-post:is([promoted]:not([promoted="false" i]), [is-promoted]:not([is-promoted="false" i])))
 reddit.com##shreddit-feed :is(shreddit-ad-post, article:has(> shreddit-ad-post)) + hr
 
 ! Comments and sidebar, new Reddit

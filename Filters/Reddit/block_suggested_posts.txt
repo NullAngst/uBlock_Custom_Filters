@@ -5,9 +5,13 @@
 
 ! Reddit marks every suggested post with the reason it was picked, like "Because you've
 ! shown interest in a similar community". Posts from subreddits you joined have no reason.
-reddit.com##shreddit-feed article:has(shreddit-post[recommendation-source]:not([recommendation-source=""]))
-reddit.com##shreddit-feed article:has(shreddit-post[recommendation-source]:not([recommendation-source=""])) + hr
+!
+! This only runs on the home feed while you're signed in. DO NOT TAKE THAT PART OUT.
+! Every post in the popular feed is marked as suggested, and Reddit also shows that feed
+! on the front page when you're signed out, so without it the whole page ends up empty.
+reddit.com##shreddit-app[user-logged-in="true"] shreddit-feed[reload-url*="home-feed"] article:has(shreddit-post[recommendation-source]:not([recommendation-source=""]))
+reddit.com##shreddit-app[user-logged-in="true"] shreddit-feed[reload-url*="home-feed"] article:has(shreddit-post[recommendation-source]:not([recommendation-source=""])) + hr
 
-! "Communities you might like" boxes
+! "Communities you might like" boxes, on any feed
 reddit.com##in-feed-community-recommendations
 reddit.com##shreddit-feed in-feed-community-recommendations + hr

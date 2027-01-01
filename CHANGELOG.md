@@ -2,6 +2,13 @@
 
 Format: [Better Changelogs](https://github.com/NullAngst/Better_Changelogs)
 
+## 2026.12.31 - Fix for empty Reddit front page
+
+* Fixed the suggested posts list hiding every post on r/popular, and on the front page when signed out. It now only runs on the home feed while signed in.
+* Fixed the promoted posts list so it can't hide a post that Reddit labels as not promoted.
+
+Why: Reddit marks every post in the popular feed as suggested, so the list emptied the whole page.
+
 ## 2026.12.31 - Sign-in popup list
 
 * Added a list that blocks the "Sign in with Google" popup on every site, and the one from Yandex.
