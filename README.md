@@ -87,11 +87,28 @@ Now whatever you picked is hidden as the page loads, and uBlock Origin picks up 
 
 ## Lists by other people
 
-Some jobs are already done well by others, so they aren't copied here. Subscribe to these the same way:
+These jobs are already done well by others, who keep their lists up to date. Nothing from them is copied here, so you subscribe to them directly and get their updates straight from them.
 
-* [AiSList for uBlock Origin](https://github.com/nmknm/ublock-aislist): hides YouTube channels that use AI voices, scripts or pictures, from a list of over 90,000 channels. `block_ai_videos` only catches the ones that admit it.
+* [AiSList for uBlock Origin](https://github.com/nmknm/ublock-aislist): hides YouTube channels that use AI voices, scripts or pictures, from a list of over 90,000 channels. Use it with `block_ai_videos`, which only catches the videos that admit it.
 * [AI uBlock Origin Blacklist](https://github.com/alvi-se/ai-ublock-blacklist): stops you from opening AI content farms, whichever search engine you came from. They still show up in the results.
 * [Huge AI Blocklist](https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist): hides sites full of AI pictures from Google, DuckDuckGo and Bing.
+
+To add them:
+
+1. Click the uBlock Origin icon, then the gears, to open the dashboard.
+2. Open the "Filter lists" tab.
+3. Scroll to the bottom and tick "Import".
+4. Paste in the address of each one you want, one per line:
+
+   ```text
+   https://raw.githubusercontent.com/nmknm/ublock-aislist/main/aislist_ublock.txt
+   https://raw.githubusercontent.com/alvi-se/ai-ublock-blacklist/master/list.txt
+   https://raw.githubusercontent.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/main/list.txt
+   ```
+
+5. Click "Apply changes" at the top.
+
+Now uBlock Origin checks those lists for updates by itself, the same as the ones here. If one of them hides something it shouldn't, report it to that project.
 
 To hide AI games from Steam search, you need a browser extension that looks each game up, or the "AI Content Disclosed" tag on SteamDB.
 

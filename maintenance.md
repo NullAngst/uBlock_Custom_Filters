@@ -27,7 +27,7 @@ Last checked: not yet
 10. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
 11. Open the Steam page of a game you know discloses AI. The title should be red.
 12. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
-13. Click the links under "Lists by other people" in `README.md`. Each project should have had an update in the last few months.
+13. Open each project and each raw address under "Lists by other people" in `README.md`. The address should show a plain text list, and the project should have had an update in the last year. If one is dead, remove it.
 14. Change the "Last checked" date at the top.
 
 ## If something is wrong
