@@ -25,15 +25,16 @@ Last checked: not yet
 7. Compare the subreddit lists to the current big subreddits in https://github.com/JeffreyCA/subreddits, in `popular.txt`. Add the new ones that fit a topic.
 8. Do the same with the `trending` files there and in https://github.com/Dfango/subreddits. They change every day, so click History on a file to see older days. Small subreddits like r/MechanicalPandey only show up in those.
 9. Search YouTube for "reaction". There should be no Shorts, and nearly no results.
-10. Search Google for "how do heat pumps work". There should be no AI Overview, and the normal results should all be there.
-11. Search Google for "living room ideas". There should be no Pinterest results.
-12. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
-13. Open the Steam page of a game you know discloses AI. The title should be red.
-14. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
-15. Sign out of Stack Overflow and open https://stackoverflow.com with the sign-in popup list on. No Google popup should appear in the corner.
-16. Open the login page there. The Google login button should still show up and work.
-17. Open each project and each raw address under "Lists by other people" in `README.md`. The address should show a plain text list, and the project should still be getting updates. Huge AI Blocklist had none between October 2025 and December 2026, so replace it if you find a newer one. If an address is dead, remove it.
-18. Change the "Last checked" date at the top.
+10. Search YouTube for "nirvana tutorial job". The videos with titles in Odia should be gone, and the guitar lessons should still be there.
+11. Search Google for "how do heat pumps work". There should be no AI Overview, and the normal results should all be there.
+12. Search Google for "living room ideas". There should be no Pinterest results.
+13. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
+14. Open the Steam page of a game you know discloses AI. The title should be red.
+15. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
+16. Sign out of Stack Overflow and open https://stackoverflow.com with the sign-in popup list on. No Google popup should appear in the corner.
+17. Open the login page there. The Google login button should still show up and work.
+18. Open each project and each raw address under "Lists by other people" in `README.md`. The address should show a plain text list, and the project should still be getting updates. Huge AI Blocklist had none between October 2025 and December 2026, so replace it if you find a newer one. If an address is dead, remove it.
+19. Change the "Last checked" date at the top.
 
 ## If something is wrong
 
