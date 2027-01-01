@@ -1,5 +1,5 @@
 ! Title: Reddit: Hide Extras
-! Description: Hides Reddit Answers, games, awards and the nags to open the app
+! Description: Hides Reddit Answers, games, awards, the sign-up panel, Popular Communities and the nags to open the app
 ! Expires: 1 day
 ! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
 
@@ -11,6 +11,15 @@ reddit.com##.search-answers-preview-section
 ! Games in the left sidebar
 reddit.com##faceplate-loader[name^="LeftNavGamesSection_"]
 reddit.com##faceplate-tracker[noun="games_drawer"]
+
+! The "Join the most real place on the internet" sign-up panel on the left. Reddit only
+! uses the flex-nav-upsell layout when you're signed out, so your normal sidebar stays.
+reddit.com##.flex-nav-upsell #left-sidebar-container
+
+! The "Popular Communities" box on the right. The second line catches the list itself if
+! Reddit changes the box around it.
+reddit.com###right-sidebar-contents .rounded-2:has(#popular-communities-list)
+reddit.com###popular-communities-list
 
 ! Awards
 reddit.com##award-button

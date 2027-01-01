@@ -41,7 +41,7 @@ These hide clutter on any subreddit:
 
 * [block_promoted_posts](Filters/Reddit/block_promoted_posts.txt): ads in feeds and comments.
 * [block_suggested_posts](Filters/Reddit/block_suggested_posts.txt): "Because you've shown interest in" posts and suggested communities. The posts part only works on your home feed while you're signed in, since the popular feed is nothing but suggestions.
-* [hide_extras](Filters/Reddit/hide_extras.txt): Reddit Answers, games, awards and "open in app" nags.
+* [hide_extras](Filters/Reddit/hide_extras.txt): Reddit Answers, games, awards, the sign-up panel, the Popular Communities box and "open in app" nags.
 
 ### YouTube
 

@@ -21,7 +21,7 @@ Last checked: not yet
 3. Do the same with https://old.reddit.com/r/nba. It should have no posts either.
 4. Scroll r/popular for a few pages with all the lists on. Add a line for any subreddit that got through.
 5. Scroll your Reddit home feed. There should be no promoted posts and no "Because you've shown interest in" posts.
-6. Sign out, or use a private window, and open https://www.reddit.com with only the suggested and promoted posts lists on. The feed should still be full of posts.
+6. Sign out, or use a private window, and open https://www.reddit.com with only the suggested and promoted posts lists on. The feed should still be full of posts. Turn on the extras list too, and the sign-up panel on the left and Popular Communities on the right should be gone.
 7. Compare the subreddit lists to the current big subreddits in https://github.com/JeffreyCA/subreddits, in `popular.txt`. Add the new ones that fit a topic.
 8. Search YouTube for "reaction". There should be no Shorts, and nearly no results.
 9. Search Google for "how do heat pumps work". There should be no AI Overview, and the normal results should all be there.
