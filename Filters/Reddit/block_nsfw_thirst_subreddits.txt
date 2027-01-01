@@ -1,0 +1,42 @@
+! Title: Reddit: Block Porn and Thirst-Trap Sub-Reddits
+! Description: Hides everything marked NSFW, plus subreddits that post attractive people, in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Anything Reddit marks NSFW, in any subreddit. This is what hides the porn, and it also
+! hides NSFW posts that are not porn, like injury photos.
+reddit.com##article:has(shreddit-post:is([nsfw], [subreddit-nsfw])), .thing.over18
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="onlyfans" i]), .thing[data-subreddit*="onlyfans" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="ladyboners" i]), .thing[data-subreddit*="ladyboners" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="gentlemanboners" i]), .thing[data-subreddit*="gentlemanboners" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Attractive people
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PrettyGirls" i]), .thing[data-subreddit="PrettyGirls" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BeautifulFemales" i]), .thing[data-subreddit="BeautifulFemales" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Celebs" i]), .thing[data-subreddit="Celebs" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Celebhub" i]), .thing[data-subreddit="Celebhub" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cosplaygirls" i]), .thing[data-subreddit="cosplaygirls" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/goddesses" i]), .thing[data-subreddit="goddesses" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/VolleyballGirls" i]), .thing[data-subreddit="VolleyballGirls" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SFWRedheads" i]), .thing[data-subreddit="SFWRedheads" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/hardbodies" i]), .thing[data-subreddit="hardbodies" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FitAndNatural" i]), .thing[data-subreddit="FitAndNatural" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/girlsinyogapants" i]), .thing[data-subreddit="girlsinyogapants" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/VindictaRateCelebs" i]), .thing[data-subreddit="VindictaRateCelebs" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/crazysexycool" i]), .thing[data-subreddit="crazysexycool" i]
+
+! Rate me and hookups
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Rateme" i]), .thing[data-subreddit="Rateme" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/truerateme" i]), .thing[data-subreddit="truerateme" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/amiugly" i]), .thing[data-subreddit="amiugly" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/amIuglyBrutallyHonest" i]), .thing[data-subreddit="amIuglyBrutallyHonest" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RoastMe" i]), .thing[data-subreddit="RoastMe" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/selfie" i]), .thing[data-subreddit="selfie" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/r4r" i]), .thing[data-subreddit="r4r" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ForeverAloneDating" i]), .thing[data-subreddit="ForeverAloneDating" i]

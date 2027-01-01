@@ -1,0 +1,15 @@
+! Title: Reddit: Block Promoted Posts
+! Description: Hides ads that Reddit mixes into feeds and comments
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Feed, new Reddit. The second line also removes the divider under the ad.
+reddit.com##shreddit-ad-post, article:has(> shreddit-ad-post), article:has(shreddit-post:is([promoted], [is-promoted]))
+reddit.com##shreddit-feed :is(shreddit-ad-post, article:has(> shreddit-ad-post)) + hr
+
+! Comments and sidebar, new Reddit
+reddit.com##shreddit-comments-page-ad, shreddit-comment-tree-ad, shreddit-async-loader[bundlename="sidebar_ad"]
+reddit.com##[data-testid="ad-container"]
+
+! Old Reddit. The 1px placeholders stay, since the page breaks without them.
+old.reddit.com##.promotedlink:not([style^="height: 1px;"]), .thing[data-promoted="true"]

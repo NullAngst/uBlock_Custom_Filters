@@ -1,0 +1,93 @@
+! Title: Reddit: Block Gacha and Mobile Game Sub-Reddits
+! Description: Hides posts about gacha games and mobile games in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="gacha" i]:not([subreddit-prefixed-name*="yogachallenge" i])), .thing[data-subreddit*="gacha" i]:not([data-subreddit*="yogachallenge" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="genshin" i]), .thing[data-subreddit*="genshin" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="honkai" i]), .thing[data-subreddit*="honkai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="starrail" i]), .thing[data-subreddit*="starrail" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="mains_hsr" i]), .thing[data-subreddit*="mains_hsr" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="mainshsr" i]), .thing[data-subreddit*="mainshsr" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="pokemongo" i]), .thing[data-subreddit*="pokemongo" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Gacha games
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/houkai3rd" i]), .thing[data-subreddit="houkai3rd" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ZenlessZoneZero" i]), .thing[data-subreddit="ZenlessZoneZero" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ZZZ_Official" i]), .thing[data-subreddit="ZZZ_Official" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/WutheringWaves" i]), .thing[data-subreddit="WutheringWaves" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NikkeMobile" i]), .thing[data-subreddit="NikkeMobile" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BlueArchive" i]), .thing[data-subreddit="BlueArchive" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/arknights" i]), .thing[data-subreddit="arknights" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Endfield" i]), .thing[data-subreddit="Endfield" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/grandorder" i]), .thing[data-subreddit="grandorder" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FGOcomics" i]), .thing[data-subreddit="FGOcomics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FireEmblemHeroes" i]), .thing[data-subreddit="FireEmblemHeroes" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AzurLane" i]), .thing[data-subreddit="AzurLane" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/girlsfrontline" i]), .thing[data-subreddit="girlsfrontline" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GirlsFrontline2" i]), .thing[data-subreddit="GirlsFrontline2" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/limbuscompany" i]), .thing[data-subreddit="limbuscompany" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Reverse1999" i]), .thing[data-subreddit="Reverse1999" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PunishingGrayRaven" i]), .thing[data-subreddit="PunishingGrayRaven" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SnowbreakOfficial" i]), .thing[data-subreddit="SnowbreakOfficial" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TowerofFantasy" i]), .thing[data-subreddit="TowerofFantasy" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/afkarena" i]), .thing[data-subreddit="afkarena" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AFKJourney" i]), .thing[data-subreddit="AFKJourney" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RaidShadowLegends" i]), .thing[data-subreddit="RaidShadowLegends" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MarvelStrikeForce" i]), .thing[data-subreddit="MarvelStrikeForce" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SWGalaxyOfHeroes" i]), .thing[data-subreddit="SWGalaxyOfHeroes" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DragonballLegends" i]), .thing[data-subreddit="DragonballLegends" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DBZDokkanBattle" i]), .thing[data-subreddit="DBZDokkanBattle" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DokkanBattleCommunity" i]), .thing[data-subreddit="DokkanBattleCommunity" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/OnePieceTC" i]), .thing[data-subreddit="OnePieceTC" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/summonerswar" i]), .thing[data-subreddit="summonerswar" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/EpicSeven" i]), .thing[data-subreddit="EpicSeven" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Granblue_en" i]), .thing[data-subreddit="Granblue_en" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/UmaMusume" i]), .thing[data-subreddit="UmaMusume" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/InfinityNikki" i]), .thing[data-subreddit="InfinityNikki" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LoveAndDeepspace" i]), .thing[data-subreddit="LoveAndDeepspace" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ProjectSekai" i]), .thing[data-subreddit="ProjectSekai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PokemonMasters" i]), .thing[data-subreddit="PokemonMasters" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CookieRunKingdoms" i]), .thing[data-subreddit="CookieRunKingdoms" i]
+
+! Genshin and Star Rail character subreddits
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ArlecchinoMains" i]), .thing[data-subreddit="ArlecchinoMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Aether_Mains" i]), .thing[data-subreddit="Aether_Mains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChioriMains" i]), .thing[data-subreddit="ChioriMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CloudRetainerMains" i]), .thing[data-subreddit="CloudRetainerMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FireflyMains" i]), .thing[data-subreddit="FireflyMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/furinamains" i]), .thing[data-subreddit="furinamains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/HuTao_Mains" i]), .thing[data-subreddit="HuTao_Mains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JingYuanMains" i]), .thing[data-subreddit="JingYuanMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/KafkaMains" i]), .thing[data-subreddit="KafkaMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NeuvilletteMains_" i]), .thing[data-subreddit="NeuvilletteMains_" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RaidenMains" i]), .thing[data-subreddit="RaidenMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SparkleMains" i]), .thing[data-subreddit="SparkleMains" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/XiaoMains" i]), .thing[data-subreddit="XiaoMains" i]
+
+! Mobile games
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PTCGP" i]), .thing[data-subreddit="PTCGP" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PokemonSleep" i]), .thing[data-subreddit="PokemonSleep" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheSilphRoad" i]), .thing[data-subreddit="TheSilphRoad" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ClashOfClans" i]), .thing[data-subreddit="ClashOfClans" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ClashRoyale" i]), .thing[data-subreddit="ClashRoyale" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Brawlstars" i]), .thing[data-subreddit="Brawlstars" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BrawlStarsCompetitive" i]), .thing[data-subreddit="BrawlStarsCompetitive" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Monopoly_GO" i]), .thing[data-subreddit="Monopoly_GO" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RoyalMatch" i]), .thing[data-subreddit="RoyalMatch" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CallOfDutyMobile" i]), .thing[data-subreddit="CallOfDutyMobile" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PUBGMobile" i]), .thing[data-subreddit="PUBGMobile" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MobileLegendsGame" i]), .thing[data-subreddit="MobileLegendsGame" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/wildrift" i]), .thing[data-subreddit="wildrift" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MarvelSnap" i]), .thing[data-subreddit="MarvelSnap" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DiabloImmortal" i]), .thing[data-subreddit="DiabloImmortal" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/battlecats" i]), .thing[data-subreddit="battlecats" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FUTMobile" i]), .thing[data-subreddit="FUTMobile" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AndroidGaming" i]), .thing[data-subreddit="AndroidGaming" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/iosgaming" i]), .thing[data-subreddit="iosgaming" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/idleon" i]), .thing[data-subreddit="idleon" i]

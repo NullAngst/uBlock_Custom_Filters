@@ -1,0 +1,45 @@
+! Title: Reddit: Block War Sub-Reddits
+! Description: Hides posts about current wars, past wars and the military in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization. War games like r/Warthunder and r/HellLetLoose are left alone.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="ukrain" i]), .thing[data-subreddit*="ukrain" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="combatfootage" i]), .thing[data-subreddit*="combatfootage" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Current wars
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/2ndYomKippurWar" i]), .thing[data-subreddit="2ndYomKippurWar" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/IsraelPalestine" i]), .thing[data-subreddit="IsraelPalestine" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Palestine" i]), .thing[data-subreddit="Palestine" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/IsraelCrimes" i]), .thing[data-subreddit="IsraelCrimes" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/syriancivilwar" i]), .thing[data-subreddit="syriancivilwar" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CredibleDefense" i]), .thing[data-subreddit="CredibleDefense" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LessCredibleDefence" i]), .thing[data-subreddit="LessCredibleDefence" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NonCredibleDefense" i]), .thing[data-subreddit="NonCredibleDefense" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/war" i]), .thing[data-subreddit="war" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JSOCarchive" i]), .thing[data-subreddit="JSOCarchive" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DroneCombat" i]), .thing[data-subreddit="DroneCombat" i]
+
+! Military and hardware
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Military" i]), .thing[data-subreddit="Military" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MilitaryPorn" i]), .thing[data-subreddit="MilitaryPorn" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/army" i]), .thing[data-subreddit="army" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/navy" i]), .thing[data-subreddit="navy" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/USMC" i]), .thing[data-subreddit="USMC" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AirForce" i]), .thing[data-subreddit="AirForce" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/WarplanePorn" i]), .thing[data-subreddit="WarplanePorn" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/WarshipPorn" i]), .thing[data-subreddit="WarshipPorn" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TankPorn" i]), .thing[data-subreddit="TankPorn" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DestroyedTanks" i]), .thing[data-subreddit="DestroyedTanks" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MilitaryGfys" i]), .thing[data-subreddit="MilitaryGfys" i]
+
+! Past wars
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/WarCollege" i]), .thing[data-subreddit="WarCollege" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ww2" i]), .thing[data-subreddit="ww2" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/wwi" i]), .thing[data-subreddit="wwi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ww1" i]), .thing[data-subreddit="ww1" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShermanPosting" i]), .thing[data-subreddit="ShermanPosting" i]

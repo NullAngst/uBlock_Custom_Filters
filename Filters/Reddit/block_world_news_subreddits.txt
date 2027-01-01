@@ -1,0 +1,40 @@
+! Title: Reddit: Block World News Sub-Reddits
+! Description: Hides posts from world news and world politics subreddits in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="geopolitic" i]), .thing[data-subreddit*="geopolitic" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! World news. anime_titties really is a world news subreddit.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/worldnews" i]), .thing[data-subreddit="worldnews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/theworldnews" i]), .thing[data-subreddit="theworldnews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/worldnewsvideo" i]), .thing[data-subreddit="worldnewsvideo" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/anime_titties" i]), .thing[data-subreddit="anime_titties" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/InternationalNews" i]), .thing[data-subreddit="InternationalNews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/worldevents" i]), .thing[data-subreddit="worldevents" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GlobalTalk" i]), .thing[data-subreddit="GlobalTalk" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/neutralnews" i]), .thing[data-subreddit="neutralnews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/worldpolitics" i]), .thing[data-subreddit="worldpolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NonCredibleDiplomacy" i]), .thing[data-subreddit="NonCredibleDiplomacy" i]
+
+! News and politics in other countries
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ukpolitics" i]), .thing[data-subreddit="ukpolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/uknews" i]), .thing[data-subreddit="uknews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GreenAndPleasant" i]), .thing[data-subreddit="GreenAndPleasant" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CanadaPolitics" i]), .thing[data-subreddit="CanadaPolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/onguardforthee" i]), .thing[data-subreddit="onguardforthee" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/canadahousing" i]), .thing[data-subreddit="canadahousing" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CanadaHousing2" i]), .thing[data-subreddit="CanadaHousing2" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AustralianPolitics" i]), .thing[data-subreddit="AustralianPolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/friendlyjordies" i]), .thing[data-subreddit="friendlyjordies" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/europeanunion" i]), .thing[data-subreddit="europeanunion" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/YUROP" i]), .thing[data-subreddit="YUROP" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/EuropeanFederalists" i]), .thing[data-subreddit="EuropeanFederalists" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/irishpolitics" i]), .thing[data-subreddit="irishpolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/China_irl" i]), .thing[data-subreddit="China_irl" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ADVChina" i]), .thing[data-subreddit="ADVChina" i]

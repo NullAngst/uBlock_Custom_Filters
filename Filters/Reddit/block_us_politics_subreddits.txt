@@ -1,0 +1,76 @@
+! Title: Reddit: Block US Politics Sub-Reddits
+! Description: Hides posts from US politics subreddits in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization. These catch the subreddits named after a party or a president.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/politic" i]:not([subreddit-prefixed-name*="politicalscience" i], [subreddit-prefixed-name*="politicalphilosophy" i])), .thing[data-subreddit^="politic" i]:not([data-subreddit*="politicalscience" i], [data-subreddit*="politicalphilosophy" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="trump" i]:not([subreddit-prefixed-name*="trumpet" i])), .thing[data-subreddit*="trump" i]:not([data-subreddit*="trumpet" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="republican" i]), .thing[data-subreddit*="republican" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="democrat" i]), .thing[data-subreddit*="democrat" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! News and discussion, all sides
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/moderatepolitics" i]), .thing[data-subreddit="moderatepolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NeutralPolitics" i]), .thing[data-subreddit="NeutralPolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AskPolitics" i]), .thing[data-subreddit="AskPolitics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Ask_Politics" i]), .thing[data-subreddit="Ask_Politics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AskConservatives" i]), .thing[data-subreddit="AskConservatives" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AskALiberal" i]), .thing[data-subreddit="AskALiberal" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/centrist" i]), .thing[data-subreddit="centrist" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Law_and_Politics" i]), .thing[data-subreddit="Law_and_Politics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/law" i]), .thing[data-subreddit="law" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/scotus" i]), .thing[data-subreddit="scotus" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/supremecourt" i]), .thing[data-subreddit="supremecourt" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/fednews" i]), .thing[data-subreddit="fednews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Presidents" i]), .thing[data-subreddit="Presidents" i]
+
+! Right
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Conservative" i]), .thing[data-subreddit="Conservative" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Libertarian" i]), .thing[data-subreddit="Libertarian" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/walkaway" i]), .thing[data-subreddit="walkaway" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Anarcho_Capitalism" i]), .thing[data-subreddit="Anarcho_Capitalism" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GoldandBlack" i]), .thing[data-subreddit="GoldandBlack" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/tuesday" i]), .thing[data-subreddit="tuesday" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitPoliticsSays" i]), .thing[data-subreddit="ShitPoliticsSays" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheLeftCantMeme" i]), .thing[data-subreddit="TheLeftCantMeme" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/IntellectualDarkWeb" i]), .thing[data-subreddit="IntellectualDarkWeb" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JordanPeterson" i]), .thing[data-subreddit="JordanPeterson" i]
+
+! Left
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Liberal" i]), .thing[data-subreddit="Liberal" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/neoliberal" i]), .thing[data-subreddit="neoliberal" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/socialism" i]), .thing[data-subreddit="socialism" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Socialism_101" i]), .thing[data-subreddit="Socialism_101" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LateStageCapitalism" i]), .thing[data-subreddit="LateStageCapitalism" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/WorkReform" i]), .thing[data-subreddit="WorkReform" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/VoteDEM" i]), .thing[data-subreddit="VoteDEM" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SandersForPresident" i]), .thing[data-subreddit="SandersForPresident" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JoeBiden" i]), .thing[data-subreddit="JoeBiden" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/KamalaHarris" i]), .thing[data-subreddit="KamalaHarris" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DarkBRANDON" i]), .thing[data-subreddit="DarkBRANDON" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/50501" i]), .thing[data-subreddit="50501" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/stupidpol" i]), .thing[data-subreddit="stupidpol" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ABoringDystopia" i]), .thing[data-subreddit="ABoringDystopia" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitLiberalsSay" i]), .thing[data-subreddit="ShitLiberalsSay" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MarchAgainstNazis" i]), .thing[data-subreddit="MarchAgainstNazis" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/esist" i]), .thing[data-subreddit="esist" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/thedavidpakmanshow" i]), .thing[data-subreddit="thedavidpakmanshow" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheMajorityReport" i]), .thing[data-subreddit="TheMajorityReport" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/VaushV" i]), .thing[data-subreddit="VaushV" i]
+
+! Mocking the other side
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ToiletPaperUSA" i]), .thing[data-subreddit="ToiletPaperUSA" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheRightCantMeme" i]), .thing[data-subreddit="TheRightCantMeme" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LeopardsAteMyFace" i]), .thing[data-subreddit="LeopardsAteMyFace" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SelfAwarewolves" i]), .thing[data-subreddit="SelfAwarewolves" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ParlerWatch" i]), .thing[data-subreddit="ParlerWatch" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Qult_Headquarters" i]), .thing[data-subreddit="Qult_Headquarters" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/QAnonCasualties" i]), .thing[data-subreddit="QAnonCasualties" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/conservativeterrorism" i]), .thing[data-subreddit="conservativeterrorism" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/EnoughMuskSpam" i]), .thing[data-subreddit="EnoughMuskSpam" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/elonmusk" i]), .thing[data-subreddit="elonmusk" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/WhitePeopleTwitter" i]), .thing[data-subreddit="WhitePeopleTwitter" i]

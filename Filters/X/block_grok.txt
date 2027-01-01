@@ -1,0 +1,18 @@
+! Title: X: Block Grok
+! Description: Hides the Grok buttons and prompts on X
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Menu, drawer and sidebar ad
+x.com,twitter.com##nav a[href$="/i/grok"], [role="menu"] a[href$="/i/grok"]
+x.com,twitter.com##[data-testid="GrokDrawer"]
+x.com,twitter.com##aside[role="complementary"]:has(> a[href^="https://grok.com/imagine"])
+
+! On posts
+x.com,twitter.com##button[aria-label="Grok actions"]
+x.com,twitter.com##button[aria-label="Profile Summary"]
+x.com,twitter.com##[data-testid="tweet"] a[href="/i/grok"]
+x.com,twitter.com##[data-testid^="followups_"]
+
+! When writing a post
+x.com,twitter.com##button[data-testid="grokImgGen"]

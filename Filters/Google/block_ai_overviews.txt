@@ -1,0 +1,14 @@
+! Title: Google: Block AI Overviews
+! Description: Hides AI Overviews and AI Mode on Google Search
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! The AI Overview. These only hide a box that holds no normal results, so if Google
+! wraps both together the overview stays and your results do too.
+www.google.*###rcnt > div:has([data-async-type="folsrch"], [id^="folsrch"], [data-subtree="aimc"]):not(#center_col, :has(#center_col, #search, #rso))
+www.google.*###center_col > div:has([data-async-type="folsrch"], [id^="folsrch"], [data-subtree="aimc"]):not(#search, #rso, :has(#search, #rso))
+www.google.*###rso > div:has([data-async-type="folsrch"], [id^="folsrch"], [data-subtree="aimc"]):not(:has(a[href] h3))
+
+! The AI Mode tab and the button in the search box
+www.google.*##[role="listitem"]:has(> a[href*="udm=50"])
+www.google.*##form[role="search"] button:has-text(/^\s*AI Mode\s*$/)

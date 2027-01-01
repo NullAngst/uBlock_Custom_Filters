@@ -1,38 +1,47 @@
 # Maintenance
 
-How to check these filter lists every couple of months. There's nothing to build, so it's mostly looking at Reddit with the lists on.
+How to check these filter lists every couple of months. There's nothing to build, so it's mostly looking at each site with the lists on.
 
 Last checked: not yet
 
 ## What can go stale
 
-* The Reddit page layout, which every rule in `Filters/Reddit` depends on. New Reddit puts each post in an `article` with a `shreddit-post` inside, and the name is in `subreddit-prefixed-name`. Old Reddit uses `.thing` with `data-subreddit`. If Reddit renames any of these, the lists stop hiding posts.
-* The subreddit names in all three lists. Subreddits get renamed, banned and replaced, and teams move or change names. A dead name does no harm, but its replacement gets through.
-* The AI list most of all, since new AI products get new subreddits all the time.
-* The raw GitHub addresses in `README.md`. They break if a file, a folder or the branch is renamed, and everyone subscribed stops getting updates.
+* The page layout of every site, which all the rules depend on. When a site renames an element, the list for it stops hiding things. YouTube, Google and X change most often.
+* New Reddit puts each post in an `article` with a `shreddit-post` inside, and the name is in `subreddit-prefixed-name`. Old Reddit uses `.thing` with `data-subreddit`. Every subreddit list in `Filters/Reddit` breaks if these change.
+* The subreddit names. Subreddits get renamed, banned and replaced. A dead name does no harm, but its replacement gets through. The AI, streamer, war and gacha lists age fastest.
+* Products that get renamed, like Rufus on Amazon or AI Overviews on Google.
+* The addresses in `README.md`. They break if a file, a folder or the branch is renamed, and everyone subscribed stops getting updates.
+* The projects under "Lists by other people" in `README.md`. They can be abandoned.
 
 ## Every couple of months
 
-1. Open each raw address from `README.md` in the browser. You should see the plain text of the list.
-2. In uBlock Origin, open the dashboard, go to "Filter lists", and click "Update now". All three lists should show no error.
-3. With the lists on, open https://www.reddit.com/r/nba. The page should load with no posts.
-4. Do the same with https://old.reddit.com/r/nba. It should have no posts either.
-5. Repeat both with r/ChatGPT and r/bollywood. Same result.
-6. Scroll r/popular for a few pages. There should be no posts from sports, AI or Indian subreddits.
-7. Add a line for anything that got through.
-8. While scrolling, open uBlock Origin's logger and look at a few hidden posts. They should all belong to the topic.
-9. Change the "Last checked" date at the top.
+1. In uBlock Origin, open the dashboard, go to "Filter lists", and click "Update now". None of these lists should show an error.
+2. Open https://www.reddit.com/r/nba with the sports list on. The page should load with no posts.
+3. Do the same with https://old.reddit.com/r/nba. It should have no posts either.
+4. Scroll r/popular for a few pages with all the lists on. Add a line for any subreddit that got through.
+5. Scroll your Reddit home feed. There should be no promoted posts and no "Because you've shown interest in" posts.
+6. Compare the subreddit lists to the current big subreddits in https://github.com/JeffreyCA/subreddits, in `popular.txt`. Add the new ones that fit a topic.
+7. Search YouTube for "reaction". There should be no Shorts, and nearly no results.
+8. Search Google for "how do heat pumps work". There should be no AI Overview, and the normal results should all be there.
+9. Search Google for "living room ideas". There should be no Pinterest results.
+10. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
+11. Open the Steam page of a game you know discloses AI. The title should be red.
+12. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
+13. Click the links under "Lists by other people" in `README.md`. Each project should have had an update in the last few months.
+14. Change the "Last checked" date at the top.
 
 ## If something is wrong
 
-* Nothing gets hidden on new or old Reddit: the layout changed. Right-click a post, choose Inspect, find the element around the whole post and the attribute with the subreddit name, then find and replace the old ones in every file in `Filters/Reddit`.
+* A list does nothing: the layout changed. Right-click something that should be hidden, choose Inspect, and compare the names around it to the rule.
+* You can't work out the new names: look at how others did it. [FrontFilter](https://github.com/fabiomolignoni/FrontFilter) covers Reddit, [Control Panel for YouTube](https://github.com/insin/control-panel-for-youtube) and [Control Panel for Twitter](https://github.com/insin/control-panel-for-twitter) cover YouTube and X, [Google AI Overviews Blocker](https://github.com/zbarnz/Google_AI_Overviews_Blocker) covers Google, and [EasyList](https://github.com/easylist/easylist) covers Amazon.
 * One subreddit gets through: check its spelling on Reddit, then add or fix its line.
-* A subreddit is hidden that shouldn't be: delete its line. If a sports word caught it, add it to a `:not(...)` the way passport and transport are in the "sports" rule.
-* A post is wrongly hidden by the Indian list: a keyword is inside another word. Move that keyword into the `\b(?:...)\b` group at the end, in both lines, so it only matches as a whole word.
+* A subreddit is hidden that shouldn't be: delete its line. If a word in its name caught it, add it to a `:not(...)` the way passport is in the "sports" rule.
+* A post or video is wrongly hidden by a title rule: a keyword is too broad. Remove it, or put `\b` on both sides so it only matches as a whole word.
 * A raw address gives a 404: a file moved. Put it back where it was, since people are subscribed to the old address.
 
 ## When you change something
 
 1. Paste the new rule into "My filters" in uBlock Origin and click "Apply changes". A rule it can't read gets marked as an error.
-2. Reload Reddit and check that it hides what you meant it to.
-3. Add an entry to `CHANGELOG.md`.
+2. Reload the site and check that it hides what you meant it to, and nothing else.
+3. If you added a list, add it to both places in `README.md`.
+4. Add an entry to `CHANGELOG.md`.

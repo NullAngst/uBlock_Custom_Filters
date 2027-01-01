@@ -1,0 +1,25 @@
+! Title: Reddit: Block US News Sub-Reddits
+! Description: Hides posts from US news subreddits in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+!
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! News
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/news" i]), .thing[data-subreddit="news" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/usanews" i]), .thing[data-subreddit="usanews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/USNEWS" i]), .thing[data-subreddit="USNEWS" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/inthenews" i]), .thing[data-subreddit="inthenews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AnythingGoesNews" i]), .thing[data-subreddit="AnythingGoesNews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/breakingnews" i]), .thing[data-subreddit="breakingnews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Full_news" i]), .thing[data-subreddit="Full_news" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/qualitynews" i]), .thing[data-subreddit="qualitynews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/UpliftingNews" i]), .thing[data-subreddit="UpliftingNews" i]
+
+! Odd news
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/nottheonion" i]), .thing[data-subreddit="nottheonion" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NewsOfTheStupid" i]), .thing[data-subreddit="NewsOfTheStupid" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/offbeat" i]), .thing[data-subreddit="offbeat" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FloridaMan" i]), .thing[data-subreddit="FloridaMan" i]

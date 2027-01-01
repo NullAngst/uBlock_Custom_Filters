@@ -1,0 +1,14 @@
+! Title: Amazon: Block Sponsored Results
+! Description: Hides paid results and ad rows on Amazon
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Search results
+amazon.*##.s-result-item:has(.puis-sponsored-label-text)
+amazon.*##[data-component-type="sp-sponsored-result"]
+amazon.*##.AdHolder
+
+! Rows of ads on product, cart and order pages
+amazon.*##[id^="sponsoredProducts"][id$="_feature_div"]
+amazon.*##div[cel_widget_id^="sp-"], div[data-csa-c-painter^="sp-"]
+amazon.*##li[role="listitem"]:has(.hybrid-widget-sponsored-label)

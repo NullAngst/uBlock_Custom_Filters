@@ -1,0 +1,57 @@
+! Title: Reddit: Block Relationship and AITA Story Sub-Reddits
+! Description: Hides relationship drama, am I the asshole posts and revenge stories in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization. These catch the AITA, AmITheJerk and IAmTheAsshole kind of names.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/aita" i]), .thing[data-subreddit^="aita" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/amithe" i]), .thing[data-subreddit^="amithe" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/iamthe" i]), .thing[data-subreddit^="iamthe" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Am I the asshole
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AmIOverreacting" i]), .thing[data-subreddit="AmIOverreacting" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/amiwrong" i]), .thing[data-subreddit="amiwrong" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BestofRedditorUpdates" i]), .thing[data-subreddit="BestofRedditorUpdates" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BORUpdates" i]), .thing[data-subreddit="BORUpdates" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/redditonwiki" i]), .thing[data-subreddit="redditonwiki" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TwoHotTakes" i]), .thing[data-subreddit="TwoHotTakes" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dustythunder" i]), .thing[data-subreddit="dustythunder" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/OhNoConsequences" i]), .thing[data-subreddit="OhNoConsequences" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CharlotteDobreYouTube" i]), .thing[data-subreddit="CharlotteDobreYouTube" i]
+
+! Relationships
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/relationship_advice" i]), .thing[data-subreddit="relationship_advice" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/relationships" i]), .thing[data-subreddit="relationships" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dating_advice" i]), .thing[data-subreddit="dating_advice" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dating" i]), .thing[data-subreddit="dating" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cheating_stories" i]), .thing[data-subreddit="cheating_stories" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Infidelity" i]), .thing[data-subreddit="Infidelity" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Marriage" i]), .thing[data-subreddit="Marriage" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DeadBedrooms" i]), .thing[data-subreddit="DeadBedrooms" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BreakUps" i]), .thing[data-subreddit="BreakUps" i]
+
+! Confessions
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TrueOffMyChest" i]), .thing[data-subreddit="TrueOffMyChest" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/offmychest" i]), .thing[data-subreddit="offmychest" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/OffMyChestPH" i]), .thing[data-subreddit="OffMyChestPH" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/confession" i]), .thing[data-subreddit="confession" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/confessions" i]), .thing[data-subreddit="confessions" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/tifu" i]), .thing[data-subreddit="tifu" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/stories" i]), .thing[data-subreddit="stories" i]
+
+! Entitled people and revenge
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/entitledparents" i]), .thing[data-subreddit="entitledparents" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/EntitledPeople" i]), .thing[data-subreddit="EntitledPeople" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MaliciousCompliance" i]), .thing[data-subreddit="MaliciousCompliance" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/pettyrevenge" i]), .thing[data-subreddit="pettyrevenge" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ProRevenge" i]), .thing[data-subreddit="ProRevenge" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NuclearRevenge" i]), .thing[data-subreddit="NuclearRevenge" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/revengestories" i]), .thing[data-subreddit="revengestories" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JUSTNOMIL" i]), .thing[data-subreddit="JUSTNOMIL" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/weddingshaming" i]), .thing[data-subreddit="weddingshaming" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/bridezillas" i]), .thing[data-subreddit="bridezillas" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChoosingBeggars" i]), .thing[data-subreddit="ChoosingBeggars" i]

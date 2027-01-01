@@ -1,0 +1,38 @@
+! Title: Reddit: Block K-pop Sub-Reddits
+! Description: Hides posts about K-pop groups in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="kpop" i]), .thing[data-subreddit*="kpop" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Groups
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/bangtan" i]), .thing[data-subreddit="bangtan" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BlackPink" i]), .thing[data-subreddit="BlackPink" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/twice" i]), .thing[data-subreddit="twice" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NewJeans" i]), .thing[data-subreddit="NewJeans" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/lesserafim" i]), .thing[data-subreddit="lesserafim" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/straykids" i]), .thing[data-subreddit="straykids" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SEVENTEEN" i]), .thing[data-subreddit="SEVENTEEN" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aespa" i]), .thing[data-subreddit="aespa" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ITZY" i]), .thing[data-subreddit="ITZY" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/IVE" i]), .thing[data-subreddit="IVE" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NCT" i]), .thing[data-subreddit="NCT" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/exo" i]), .thing[data-subreddit="exo" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/red_velvet" i]), .thing[data-subreddit="red_velvet" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GIDLE" i]), .thing[data-subreddit="GIDLE" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ATEEZ" i]), .thing[data-subreddit="ATEEZ" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TomorrowByTogether" i]), .thing[data-subreddit="TomorrowByTogether" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/enhypen" i]), .thing[data-subreddit="enhypen" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NMIXX" i]), .thing[data-subreddit="NMIXX" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LOONA" i]), .thing[data-subreddit="LOONA" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GFRIEND" i]), .thing[data-subreddit="GFRIEND" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/mamamoo" i]), .thing[data-subreddit="mamamoo" i]
+
+! General
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/koreanvariety" i]), .thing[data-subreddit="koreanvariety" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/kpoopheads" i]), .thing[data-subreddit="kpoopheads" i]

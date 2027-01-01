@@ -1,0 +1,52 @@
+! Title: Reddit: Block Rage Bait and Public Freakout Sub-Reddits
+! Description: Hides public freakouts, rage bait and cringe posts in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="freakout" i]), .thing[data-subreddit*="freakout" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="maincharacter" i]), .thing[data-subreddit*="maincharacter" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="cringe" i]), .thing[data-subreddit*="cringe" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Bad behavior
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/iamatotalpieceofshit" i]), .thing[data-subreddit="iamatotalpieceofshit" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/trashy" i]), .thing[data-subreddit="trashy" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/awfuleverything" i]), .thing[data-subreddit="awfuleverything" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NoahGetTheBoat" i]), .thing[data-subreddit="NoahGetTheBoat" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/tooktoomuch" i]), .thing[data-subreddit="tooktoomuch" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JusticeServed" i]), .thing[data-subreddit="JusticeServed" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/instantkarma" i]), .thing[data-subreddit="instantkarma" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Bad_Cop_No_Donut" i]), .thing[data-subreddit="Bad_Cop_No_Donut" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BoomersBeingFools" i]), .thing[data-subreddit="BoomersBeingFools" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FuckYouKaren" i]), .thing[data-subreddit="FuckYouKaren" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/karensoftiktok" i]), .thing[data-subreddit="karensoftiktok" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/insanepeoplefacebook" i]), .thing[data-subreddit="insanepeoplefacebook" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/insaneparents" i]), .thing[data-subreddit="insaneparents" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FAFO" i]), .thing[data-subreddit="FAFO" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ThatsInsane" i]), .thing[data-subreddit="ThatsInsane" i]
+
+! Getting annoyed on purpose
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/mildlyinfuriating" i]), .thing[data-subreddit="mildlyinfuriating" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/extremelyinfuriating" i]), .thing[data-subreddit="extremelyinfuriating" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/facepalm" i]), .thing[data-subreddit="facepalm" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Wellthatsucks" i]), .thing[data-subreddit="Wellthatsucks" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/therewasanattempt" i]), .thing[data-subreddit="therewasanattempt" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/clevercomebacks" i]), .thing[data-subreddit="clevercomebacks" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MurderedByWords" i]), .thing[data-subreddit="MurderedByWords" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/confidentlyincorrect" i]), .thing[data-subreddit="confidentlyincorrect" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NotHowGirlsWork" i]), .thing[data-subreddit="NotHowGirlsWork" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Nicegirls" i]), .thing[data-subreddit="Nicegirls" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/niceguys" i]), .thing[data-subreddit="niceguys" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/IncelTears" i]), .thing[data-subreddit="IncelTears" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AmericaBad" i]), .thing[data-subreddit="AmericaBad" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitAmericansSay" i]), .thing[data-subreddit="ShitAmericansSay" i]
+
+! Hot takes
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/unpopularopinion" i]), .thing[data-subreddit="unpopularopinion" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TrueUnpopularOpinion" i]), .thing[data-subreddit="TrueUnpopularOpinion" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/The10thDentist" i]), .thing[data-subreddit="The10thDentist" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PurplePillDebate" i]), .thing[data-subreddit="PurplePillDebate" i]

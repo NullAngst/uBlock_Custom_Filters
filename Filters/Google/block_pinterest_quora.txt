@@ -1,0 +1,12 @@
+! Title: Google: Block Pinterest and Quora
+! Description: Hides Pinterest and Quora from Google Search and Google Images
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Search results
+www.google.*###rso .MjjYud:has(a:has(h3):is([href*="://pinterest."], [href*=".pinterest."]))
+www.google.*###rso .MjjYud:has(a:has(h3):is([href*="://quora.com"], [href*=".quora.com"]))
+
+! Google Images
+www.google.*##div[data-lpage*="pinterest."], .isv-r:has(a[href*=".pinterest."])
+www.google.*##div[data-lpage*="quora.com"], .isv-r:has(a[href*=".quora.com"])

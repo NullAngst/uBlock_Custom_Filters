@@ -1,0 +1,22 @@
+! Title: Reddit: Block Influencer Snark Sub-Reddits
+! Description: Hides posts that gossip about or pick apart influencers in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization. This one word catches nearly all of them.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="snark" i]), .thing[data-subreddit*="snark" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Snark without the word in the name
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Instagramreality" i]), .thing[data-subreddit="Instagramreality" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BeautyGuruChatter" i]), .thing[data-subreddit="BeautyGuruChatter" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/tiktokgossip" i]), .thing[data-subreddit="tiktokgossip" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/HilariaBaldwin" i]), .thing[data-subreddit="HilariaBaldwin" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LinkedInLunatics" i]), .thing[data-subreddit="LinkedInLunatics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitMomGroupsSay" i]), .thing[data-subreddit="ShitMomGroupsSay" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/antiMLM" i]), .thing[data-subreddit="antiMLM" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Influencersinthewild" i]), .thing[data-subreddit="Influencersinthewild" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/travisandtaylor" i]), .thing[data-subreddit="travisandtaylor" i]
