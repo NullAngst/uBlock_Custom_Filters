@@ -1,0 +1,73 @@
+! Title: Reddit: Block Celebrity, Reality TV and Royals Sub-Reddits
+! Description: Hides posts about celebrity gossip, reality TV and the royal family in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="kardashian" i]), .thing[data-subreddit*="kardashian" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="realhousewives" i]), .thing[data-subreddit*="realhousewives" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="bachelor" i]:not([subreddit-prefixed-name*="bachelorsofart" i], [subreddit-prefixed-name*="bachelorette_party" i])), .thing[data-subreddit*="bachelor" i]:not([data-subreddit*="bachelorsofart" i], [data-subreddit*="bachelorette_party" i])
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Celebrity gossip
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Fauxmoi" i]), .thing[data-subreddit="Fauxmoi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/popculturechat" i]), .thing[data-subreddit="popculturechat" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/entertainment" i]), .thing[data-subreddit="entertainment" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Deuxmoi" i]), .thing[data-subreddit="Deuxmoi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/whatthefrockk" i]), .thing[data-subreddit="whatthefrockk" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/tiktokgossip" i]), .thing[data-subreddit="tiktokgossip" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/KUWTK" i]), .thing[data-subreddit="KUWTK" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TaylorSwift" i]), .thing[data-subreddit="TaylorSwift" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TrueSwifties" i]), .thing[data-subreddit="TrueSwifties" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SwiftlyNeutral" i]), .thing[data-subreddit="SwiftlyNeutral" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GaylorSwift" i]), .thing[data-subreddit="GaylorSwift" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/taylorandtravis" i]), .thing[data-subreddit="taylorandtravis" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/travisandtaylor" i]), .thing[data-subreddit="travisandtaylor" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TaylorSwiftJets" i]), .thing[data-subreddit="TaylorSwiftJets" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ariheads" i]), .thing[data-subreddit="ariheads" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/beyonce" i]), .thing[data-subreddit="beyonce" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SydneySweeney" i]), .thing[data-subreddit="SydneySweeney" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/InsideMollywood" i]), .thing[data-subreddit="InsideMollywood" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChikaPH" i]), .thing[data-subreddit="ChikaPH" i]
+
+! Reality TV
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/vanderpumprules" i]), .thing[data-subreddit="vanderpumprules" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Vanderpumpaholics" i]), .thing[data-subreddit="Vanderpumpaholics" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/belowdeck" i]), .thing[data-subreddit="belowdeck" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RHOBH" i]), .thing[data-subreddit="RHOBH" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/southerncharm" i]), .thing[data-subreddit="southerncharm" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LoveIslandTV" i]), .thing[data-subreddit="LoveIslandTV" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LoveIslandUSA" i]), .thing[data-subreddit="LoveIslandUSA" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LoveIsBlindOnNetflix" i]), .thing[data-subreddit="LoveIsBlindOnNetflix" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LoveOnTheSpectrumShow" i]), .thing[data-subreddit="LoveOnTheSpectrumShow" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/loveafterlockup" i]), .thing[data-subreddit="loveafterlockup" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/90DayFiance" i]), .thing[data-subreddit="90DayFiance" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/90dayfianceuncensored" i]), .thing[data-subreddit="90dayfianceuncensored" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MAFS_AU" i]), .thing[data-subreddit="MAFS_AU" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MarriedAtFirstSight" i]), .thing[data-subreddit="MarriedAtFirstSight" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TooHotToHandle" i]), .thing[data-subreddit="TooHotToHandle" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Singlesinferno2" i]), .thing[data-subreddit="Singlesinferno2" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SisterWives" i]), .thing[data-subreddit="SisterWives" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TeenMomOGandTeenMom2" i]), .thing[data-subreddit="TeenMomOGandTeenMom2" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/jerseyshore" i]), .thing[data-subreddit="jerseyshore" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dancemoms" i]), .thing[data-subreddit="dancemoms" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SellingSunset" i]), .thing[data-subreddit="SellingSunset" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/survivor" i]), .thing[data-subreddit="survivor" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BigBrother" i]), .thing[data-subreddit="BigBrother" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BigBrotherBrasil" i]), .thing[data-subreddit="BigBrotherBrasil" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/biggboss" i]), .thing[data-subreddit="biggboss" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheTraitors" i]), .thing[data-subreddit="TheTraitors" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MtvChallenge" i]), .thing[data-subreddit="MtvChallenge" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheAmazingRace" i]), .thing[data-subreddit="TheAmazingRace" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/rupaulsdragrace" i]), .thing[data-subreddit="rupaulsdragrace" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dragrace" i]), .thing[data-subreddit="dragrace" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DragRaceTea" i]), .thing[data-subreddit="DragRaceTea" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/HellsKitchen" i]), .thing[data-subreddit="HellsKitchen" i]
+
+! Royals
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SaintMeghanMarkle" i]), .thing[data-subreddit="SaintMeghanMarkle" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RoyalsGossip" i]), .thing[data-subreddit="RoyalsGossip" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BritishRoyals" i]), .thing[data-subreddit="BritishRoyals" i]

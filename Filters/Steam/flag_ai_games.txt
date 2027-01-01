@@ -1,0 +1,10 @@
+! Title: Steam: Flag AI Games
+! Description: Turns the title red on Steam store pages of games that disclose AI content
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! This flags games and does not hide them. Steam only puts the AI disclosure on a game's
+! own store page, so a filter can't see it in search results or lists.
+! Works with the store in English.
+store.steampowered.com##body:has(#game_area_content_descriptors h2:has-text(/AI Generated Content Disclosure/i)) #appHubAppName:style(color: #ff4747 !important;)
+store.steampowered.com###game_area_content_descriptors:has(h2:has-text(/AI Generated Content Disclosure/i)):style(outline: 3px solid #ff4747 !important; outline-offset: 6px !important;)

@@ -1,0 +1,93 @@
+! Title: Reddit: Block AI Sub-Reddits
+! Description: Hides posts from AI subreddits in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+!
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! OpenAI
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPT" i]), .thing[data-subreddit="ChatGPT" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPTPro" i]), .thing[data-subreddit="ChatGPTPro" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPTCoding" i]), .thing[data-subreddit="ChatGPTCoding" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPTPromptGenius" i]), .thing[data-subreddit="ChatGPTPromptGenius" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/OpenAI" i]), .thing[data-subreddit="OpenAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SoraAi" i]), .thing[data-subreddit="SoraAi" i]
+
+! Anthropic
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ClaudeAI" i]), .thing[data-subreddit="ClaudeAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ClaudeCode" i]), .thing[data-subreddit="ClaudeCode" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Anthropic" i]), .thing[data-subreddit="Anthropic" i]
+
+! Google
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GeminiAI" i]), .thing[data-subreddit="GeminiAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GoogleGeminiAI" i]), .thing[data-subreddit="GoogleGeminiAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Bard" i]), .thing[data-subreddit="Bard" i]
+
+! Other chatbots
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/grok" i]), .thing[data-subreddit="grok" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DeepSeek" i]), .thing[data-subreddit="DeepSeek" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/perplexity_ai" i]), .thing[data-subreddit="perplexity_ai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CharacterAI" i]), .thing[data-subreddit="CharacterAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SillyTavernAI" i]), .thing[data-subreddit="SillyTavernAI" i]
+
+! Coding with AI
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GithubCopilot" i]), .thing[data-subreddit="GithubCopilot" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cursor" i]), .thing[data-subreddit="cursor" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/vibecoding" i]), .thing[data-subreddit="vibecoding" i]
+
+! General. ArtificialInteligence is spelled that way on Reddit, so leave the typo.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/singularity" i]), .thing[data-subreddit="singularity" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/accelerate" i]), .thing[data-subreddit="accelerate" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/agi" i]), .thing[data-subreddit="agi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/artificial" i]), .thing[data-subreddit="artificial" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ArtificialInteligence" i]), .thing[data-subreddit="ArtificialInteligence" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MachineLearning" i]), .thing[data-subreddit="MachineLearning" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AI_Agents" i]), .thing[data-subreddit="AI_Agents" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PromptEngineering" i]), .thing[data-subreddit="PromptEngineering" i]
+
+! Running models locally
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LocalLLaMA" i]), .thing[data-subreddit="LocalLLaMA" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LocalLLM" i]), .thing[data-subreddit="LocalLLM" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ollama" i]), .thing[data-subreddit="ollama" i]
+
+! Images, video and music
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/StableDiffusion" i]), .thing[data-subreddit="StableDiffusion" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/comfyui" i]), .thing[data-subreddit="comfyui" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/midjourney" i]), .thing[data-subreddit="midjourney" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aiArt" i]), .thing[data-subreddit="aiArt" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DefendingAIArt" i]), .thing[data-subreddit="DefendingAIArt" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aiwars" i]), .thing[data-subreddit="aiwars" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aivideo" i]), .thing[data-subreddit="aivideo" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SunoAI" i]), .thing[data-subreddit="SunoAI" i]
+
+! Making fun of AI, or against it. These get hidden too, since they mostly repost AI
+! pictures and videos.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/antiai" i]), .thing[data-subreddit="antiai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/antiaiart" i]), .thing[data-subreddit="antiaiart" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ArtistHate" i]), .thing[data-subreddit="ArtistHate" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Ai_art_is_not_art" i]), .thing[data-subreddit="Ai_art_is_not_art" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FuckAI" i]), .thing[data-subreddit="FuckAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/fuck_ai_slop" i]), .thing[data-subreddit="fuck_ai_slop" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/stupidAI" i]), .thing[data-subreddit="stupidAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/clankers" i]), .thing[data-subreddit="clankers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cogsuckers" i]), .thing[data-subreddit="cogsuckers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitAIBrosSay" i]), .thing[data-subreddit="ShitAIBrosSay" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitAiRageBaitersSay" i]), .thing[data-subreddit="ShitAiRageBaitersSay" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AIDangers" i]), .thing[data-subreddit="AIDangers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PoisonFountain" i]), .thing[data-subreddit="PoisonFountain" i]
+
+! Any name that contains "facebookai" or "aislop", like r/FacebookAIslop and r/aislop.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="facebookai" i]), .thing[data-subreddit*="facebookai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="aislop" i]), .thing[data-subreddit*="aislop" i]
+
+! Asking if something is AI
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RealOrAI" i]), .thing[data-subreddit="RealOrAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/isthisAI" i]), .thing[data-subreddit="isthisAI" i]
+
+! More for and against AI
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DefendingAI" i]), .thing[data-subreddit="DefendingAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ProAI" i]), .thing[data-subreddit="ProAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Pro_Ai_Art" i]), .thing[data-subreddit="Pro_Ai_Art" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AIWarsButBetter" i]), .thing[data-subreddit="AIWarsButBetter" i]

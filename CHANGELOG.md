@@ -1,0 +1,18 @@
+# Changelog
+
+Format: [Better Changelogs](https://github.com/NullAngst/Better_Changelogs)
+
+## 2026.12.31 - Filter lists for Reddit, YouTube, Google, Amazon, Steam and X
+
+* Added 21 Reddit topic lists: US politics, US news, world news, war, celebrities, streamers, influencer snark, relationship stories, rage bait, gore and fights, crypto and stocks, gacha games, anime, K-pop, memes, NSFW, sports, AI, India, US places and world places.
+* Added 3 Reddit clutter lists: promoted posts, suggested posts, and extras like Reddit Answers, games, awards and app nags.
+* Added YouTube lists for Shorts, AI videos, sports and reaction videos.
+* Added Google lists for AI Overviews, and for Pinterest and Quora.
+* Added Amazon lists for sponsored results and the AI assistant.
+* Added a Steam list that flags games with an AI disclosure on their store page.
+* Added X lists for blue check replies and Grok.
+* Added install steps to the README, and a maintenance guide.
+* Added steps for subscribing to three AI blocklists made by other people.
+* Added the CC0 1.0 license, so anyone can use the lists and build on them.
+
+Why: The rules were loose lines to paste in by hand, and lists in a repo can be subscribed to and updated.

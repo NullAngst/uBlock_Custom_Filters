@@ -1,0 +1,63 @@
+! Title: Reddit: Block Streamer and YouTuber Drama Sub-Reddits
+! Description: Hides posts about streamers, YouTubers and podcasters in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+!
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Drama
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LivestreamFail" i]), .thing[data-subreddit="LivestreamFail" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/youtubedrama" i]), .thing[data-subreddit="youtubedrama" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SubredditDrama" i]), .thing[data-subreddit="SubredditDrama" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/HobbyDrama" i]), .thing[data-subreddit="HobbyDrama" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BeautyGuruChatter" i]), .thing[data-subreddit="BeautyGuruChatter" i]
+
+! Streamers
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Asmongold" i]), .thing[data-subreddit="Asmongold" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/xqcow" i]), .thing[data-subreddit="xqcow" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/forsen" i]), .thing[data-subreddit="forsen" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Mizkif" i]), .thing[data-subreddit="Mizkif" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Destiny" i]), .thing[data-subreddit="Destiny" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Hasan_Piker" i]), .thing[data-subreddit="Hasan_Piker" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Cr1TiKaL" i]), .thing[data-subreddit="Cr1TiKaL" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/loltyler1" i]), .thing[data-subreddit="loltyler1" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/KaiCenat" i]), .thing[data-subreddit="KaiCenat" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Ishowspeed" i]), .thing[data-subreddit="Ishowspeed" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PaymoneyWubby" i]), .thing[data-subreddit="PaymoneyWubby" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/northernlion" i]), .thing[data-subreddit="northernlion" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/jerma985" i]), .thing[data-subreddit="jerma985" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LudwigAhgren" i]), .thing[data-subreddit="LudwigAhgren" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DrDisrespectLive" i]), .thing[data-subreddit="DrDisrespectLive" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/F1NN5TER" i]), .thing[data-subreddit="F1NN5TER" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/jschlattsubmissions" i]), .thing[data-subreddit="jschlattsubmissions" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Papaplatte" i]), .thing[data-subreddit="Papaplatte" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RPClipsGTA" i]), .thing[data-subreddit="RPClipsGTA" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NoPixel" i]), .thing[data-subreddit="NoPixel" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Twitch" i]), .thing[data-subreddit="Twitch" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/VShojo" i]), .thing[data-subreddit="VShojo" i]
+
+! YouTubers
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PewdiepieSubmissions" i]), .thing[data-subreddit="PewdiepieSubmissions" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MrBeast" i]), .thing[data-subreddit="MrBeast" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/h3h3productions" i]), .thing[data-subreddit="h3h3productions" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Sidemen" i]), .thing[data-subreddit="Sidemen" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ksi" i]), .thing[data-subreddit="ksi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Markiplier" i]), .thing[data-subreddit="Markiplier" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/videogamedunkey" i]), .thing[data-subreddit="videogamedunkey" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/pyrocynical" i]), .thing[data-subreddit="pyrocynical" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/boogie2988" i]), .thing[data-subreddit="boogie2988" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheCompletionist2" i]), .thing[data-subreddit="TheCompletionist2" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DreamWasTaken" i]), .thing[data-subreddit="DreamWasTaken" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GregDoucette" i]), .thing[data-subreddit="GregDoucette" i]
+
+! Podcasters
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JoeRogan" i]), .thing[data-subreddit="JoeRogan" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TheoVon" i]), .thing[data-subreddit="TheoVon" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/thefighterandthekid" i]), .thing[data-subreddit="thefighterandthekid" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CallHerDaddy" i]), .thing[data-subreddit="CallHerDaddy" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/canceledpod" i]), .thing[data-subreddit="canceledpod" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/H3Podcast" i]), .thing[data-subreddit="H3Podcast" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DecodingTheGurus" i]), .thing[data-subreddit="DecodingTheGurus" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/samharris" i]), .thing[data-subreddit="samharris" i]

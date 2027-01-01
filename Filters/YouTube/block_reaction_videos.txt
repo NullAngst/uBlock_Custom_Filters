@@ -1,0 +1,8 @@
+! Title: YouTube: Block Reaction Videos
+! Description: Hides reaction and first time watching videos on YouTube
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Matched on the title. Chemical, chain, nuclear and allergic reactions are left alone,
+! and so is React, the programming library.
+www.youtube.com##:is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, #related yt-lockup-view-model):has(h3:has-text(/(?<!\b(?:chemical|chain|nuclear|allergic|redox|fusion|fission) )\breactions?\b|#react(?:ion|ions|ionvideo)?\b|\breacts\b|\breacting to\b|\bfirst time (?:watching|hearing|listening|seeing|reacting)\b/i))

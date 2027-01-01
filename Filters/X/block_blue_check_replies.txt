@@ -1,0 +1,11 @@
+! Title: X: Block Blue Check Replies
+! Description: Hides replies from accounts that pay for a blue check on X
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Only on a post's own page. The post you opened stays, even if its author has a blue
+! check, but their own replies under it get hidden too. Gold and gray checks stay.
+x.com,twitter.com##:matches-path(/\/status\/\d/)[data-testid="cellInnerDiv"]:has(article[data-testid="tweet"]:not([tabindex="-1"]) [data-testid="User-Name"] svg[data-testid="icon-verified"]:not(:has(linearGradient, [clip-rule="evenodd"])))
+
+! The newer page layout
+x.com,twitter.com##:matches-path(/\/status\/\d/)[data-navigation-stop]:not([tabindex="-1"]):has(> article use[href="#icon-verified-premium-color"])

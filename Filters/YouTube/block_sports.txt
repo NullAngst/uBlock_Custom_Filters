@@ -1,0 +1,10 @@
+! Title: YouTube: Block Sports
+! Description: Hides sports videos on YouTube
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Matched on the title, whole words only. To add a word, put |word after wicket.
+www.youtube.com##:is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, #related yt-lockup-view-model):has(h3:has-text(/\b(?:NFL|NBA|WNBA|MLB|NHL|NCAA|MLS|UFC|MMA|ESPN|FIFA|UEFA|WWE|AEW|NASCAR|PGA|IPL|football|soccer|basketball|baseball|softball|hockey|rugby|golf|tennis|boxing|wrestling|volleyball|super bowl|world series|stanley cup|world cup|march madness|premier league|champions league|la liga|bundesliga|serie a|formula 1|F1|grand prix|motogp|touchdowns?|quarterbacks?|home runs?|slam dunks?|playoffs?|wicket)\b/i))
+
+! Matched on the channel
+www.youtube.com##:is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, #related yt-lockup-view-model):has(a:is([href="/@NFL" i], [href="/@NBA" i], [href="/@MLB" i], [href="/@NHL" i], [href="/@espn" i], [href="/@UFC" i], [href="/@WWE" i]))

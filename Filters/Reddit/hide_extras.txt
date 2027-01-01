@@ -1,0 +1,25 @@
+! Title: Reddit: Hide Extras
+! Description: Hides Reddit Answers, games, awards and the nags to open the app
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Reddit Answers
+reddit.com###answers-nav-button
+reddit.com##[id^="answers-suggested-queries"]
+reddit.com##.search-answers-preview-section
+
+! Games in the left sidebar
+reddit.com##faceplate-loader[name^="LeftNavGamesSection_"]
+reddit.com##faceplate-tracker[noun="games_drawer"]
+
+! Awards
+reddit.com##award-button
+
+! "Open in app" nags, mostly on phones
+reddit.com##xpromo-app-selector, xpromo-top-button, xpromo-new-nsfw-blocking-modal
+reddit.com##[bundlename="bottom_bar_xpromo"], [bundlename="app_selector"]
+reddit.com##[id^="configured-xpromo-"], [class*="configured-xpromo-"]
+reddit.com##[class*="XPromo"]
+reddit.com##[slot="use-app"]
+! The app popup locks scrolling, so this unlocks it.
+reddit.com##body.scroll-disabled:style(overflow: visible !important; position: static !important;)

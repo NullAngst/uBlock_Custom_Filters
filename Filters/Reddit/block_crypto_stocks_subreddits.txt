@@ -1,0 +1,85 @@
+! Title: Reddit: Block Crypto, Stocks and Get-Rich-Quick Sub-Reddits
+! Description: Hides posts about crypto, stock trading and side hustles in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Name patterns, any capitalization.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="crypto" i]:not([subreddit-prefixed-name*="cryptography" i], [subreddit-prefixed-name*="cryptozoology" i], [subreddit-prefixed-name*="cryptotheci" i], [subreddit-prefixed-name*="cryptogram" i])), .thing[data-subreddit*="crypto" i]:not([data-subreddit*="cryptography" i], [data-subreddit*="cryptozoology" i], [data-subreddit*="cryptotheci" i], [data-subreddit*="cryptogram" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="bitcoin" i]), .thing[data-subreddit*="bitcoin" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="streetbets" i]), .thing[data-subreddit*="streetbets" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="stockmarket" i]), .thing[data-subreddit*="stockmarket" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/nft" i]), .thing[data-subreddit^="nft" i]
+
+! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
+! To stop hiding a subreddit, delete its line. To add one, copy a line and change
+! the name in BOTH places.
+
+! Crypto
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/btc" i]), .thing[data-subreddit="btc" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ethereum" i]), .thing[data-subreddit="ethereum" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ethtrader" i]), .thing[data-subreddit="ethtrader" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ethfinance" i]), .thing[data-subreddit="ethfinance" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dogecoin" i]), .thing[data-subreddit="dogecoin" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SHIBArmy" i]), .thing[data-subreddit="SHIBArmy" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cardano" i]), .thing[data-subreddit="cardano" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/solana" i]), .thing[data-subreddit="solana" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Ripple" i]), .thing[data-subreddit="Ripple" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/XRP" i]), .thing[data-subreddit="XRP" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Monero" i]), .thing[data-subreddit="Monero" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/litecoin" i]), .thing[data-subreddit="litecoin" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/algorand" i]), .thing[data-subreddit="algorand" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cosmosnetwork" i]), .thing[data-subreddit="cosmosnetwork" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Coinbase" i]), .thing[data-subreddit="Coinbase" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ledgerwallet" i]), .thing[data-subreddit="ledgerwallet" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CelsiusNetwork" i]), .thing[data-subreddit="CelsiusNetwork" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/defi" i]), .thing[data-subreddit="defi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Buttcoin" i]), .thing[data-subreddit="Buttcoin" i]
+
+! Stocks and trading
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/stocks" i]), .thing[data-subreddit="stocks" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/investing" i]), .thing[data-subreddit="investing" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/options" i]), .thing[data-subreddit="options" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Daytrading" i]), .thing[data-subreddit="Daytrading" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/pennystocks" i]), .thing[data-subreddit="pennystocks" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Superstonk" i]), .thing[data-subreddit="Superstonk" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GME" i]), .thing[data-subreddit="GME" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/gme_meltdown" i]), .thing[data-subreddit="gme_meltdown" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/amcstock" i]), .thing[data-subreddit="amcstock" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BBBY" i]), .thing[data-subreddit="BBBY" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Shortsqueeze" i]), .thing[data-subreddit="Shortsqueeze" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SPACs" i]), .thing[data-subreddit="SPACs" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/thetagang" i]), .thing[data-subreddit="thetagang" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ValueInvesting" i]), .thing[data-subreddit="ValueInvesting" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dividends" i]), .thing[data-subreddit="dividends" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Forex" i]), .thing[data-subreddit="Forex" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FuturesTrading" i]), .thing[data-subreddit="FuturesTrading" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/algotrading" i]), .thing[data-subreddit="algotrading" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Trading" i]), .thing[data-subreddit="Trading" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TradingView" i]), .thing[data-subreddit="TradingView" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/unusual_whales" i]), .thing[data-subreddit="unusual_whales" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PLTR" i]), .thing[data-subreddit="PLTR" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RobinHood" i]), .thing[data-subreddit="RobinHood" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Webull" i]), .thing[data-subreddit="Webull" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/thinkorswim" i]), .thing[data-subreddit="thinkorswim" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/interactivebrokers" i]), .thing[data-subreddit="interactivebrokers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Schwab" i]), .thing[data-subreddit="Schwab" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Aktien" i]), .thing[data-subreddit="Aktien" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Gold" i]), .thing[data-subreddit="Gold" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Wallstreetsilver" i]), .thing[data-subreddit="Wallstreetsilver" i]
+
+! Get rich quick
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/passive_income" i]), .thing[data-subreddit="passive_income" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/beermoney" i]), .thing[data-subreddit="beermoney" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/beermoneyuk" i]), .thing[data-subreddit="beermoneyuk" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/sidehustle" i]), .thing[data-subreddit="sidehustle" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/WorkOnline" i]), .thing[data-subreddit="WorkOnline" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SwagBucks" i]), .thing[data-subreddit="SwagBucks" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dropship" i]), .thing[data-subreddit="dropship" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dropshipping" i]), .thing[data-subreddit="dropshipping" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Entrepreneur" i]), .thing[data-subreddit="Entrepreneur" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/EntrepreneurRideAlong" i]), .thing[data-subreddit="EntrepreneurRideAlong" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/juststart" i]), .thing[data-subreddit="juststart" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FulfillmentByAmazon" i]), .thing[data-subreddit="FulfillmentByAmazon" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/sportsbetting" i]), .thing[data-subreddit="sportsbetting" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/sportsbook" i]), .thing[data-subreddit="sportsbook" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/gambling" i]), .thing[data-subreddit="gambling" i]

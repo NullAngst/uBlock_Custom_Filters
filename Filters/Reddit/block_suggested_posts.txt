@@ -1,0 +1,13 @@
+! Title: Reddit: Block Suggested Posts
+! Description: Hides posts in your home feed from subreddits you did not join
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Reddit marks every suggested post with the reason it was picked, like "Because you've
+! shown interest in a similar community". Posts from subreddits you joined have no reason.
+reddit.com##shreddit-feed article:has(shreddit-post[recommendation-source]:not([recommendation-source=""]))
+reddit.com##shreddit-feed article:has(shreddit-post[recommendation-source]:not([recommendation-source=""])) + hr
+
+! "Communities you might like" boxes
+reddit.com##in-feed-community-recommendations
+reddit.com##shreddit-feed in-feed-community-recommendations + hr

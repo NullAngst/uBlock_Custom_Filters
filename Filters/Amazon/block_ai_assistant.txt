@@ -1,0 +1,13 @@
+! Title: Amazon: Block AI Assistant
+! Description: Hides Rufus, the AI shopping assistant on Amazon
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Button in the top bar, and the chat panel
+amazon.*##.nav-rufus-disco
+amazon.*##.rufus-panel-container
+
+! Suggested questions in search and on product pages
+amazon.*##.rufus-pill
+amazon.*##.s-ask-rufus-mshop-suggestion-container
+amazon.*##[id^="sac-suggestion-row-"]:has([class*="rufus"])

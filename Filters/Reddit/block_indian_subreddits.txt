@@ -1,0 +1,39 @@
+! Title: Reddit: Block Indian Sub-Reddits
+! Description: Hides posts about India and posts from Indian subreddits in Reddit feeds
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Keywords, any capitalization. These check the title, the subreddit name and any
+! preview text in the feed, so a post in any subreddit is hidden if it mentions one.
+! Indiana, Indianan and Indianapolis are left alone. To add a word, put |word after noida
+! in BOTH lines. The first line is new Reddit and the second is old Reddit.
+www.reddit.com##article:has-text(/india(?!na(?:\b|_|ns?\b|polis))|bolly|delhi|mumbai|bombay|bangalore|bengaluru|hyderabad|chennai|kolkata|calcutta|ahmedabad|jaipur|lucknow|kanpur|nagpur|gurgaon|gurugram|noida|\b(?:pune|surat|indore|patna)\b/i)
+old.reddit.com##.thing.link:has-text(/india(?!na(?:\b|_|ns?\b|polis))|bolly|delhi|mumbai|bombay|bangalore|bengaluru|hyderabad|chennai|kolkata|calcutta|ahmedabad|jaipur|lucknow|kanpur|nagpur|gurgaon|gurugram|noida|\b(?:pune|surat|indore|patna)\b/i)
+
+! Subreddits the keywords miss, matched on the exact name. To stop hiding one, delete
+! its line. To add one, copy a line and change the name in BOTH places.
+
+! States and cities
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Kerala" i]), .thing[data-subreddit="Kerala" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TamilNadu" i]), .thing[data-subreddit="TamilNadu" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Karnataka" i]), .thing[data-subreddit="Karnataka" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Maharashtra" i]), .thing[data-subreddit="Maharashtra" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/telangana" i]), .thing[data-subreddit="telangana" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/andhra_pradesh" i]), .thing[data-subreddit="andhra_pradesh" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/westbengal" i]), .thing[data-subreddit="westbengal" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Goa" i]), .thing[data-subreddit="Goa" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Chandigarh" i]), .thing[data-subreddit="Chandigarh" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Coimbatore" i]), .thing[data-subreddit="Coimbatore" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Kochi" i]), .thing[data-subreddit="Kochi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Trivandrum" i]), .thing[data-subreddit="Trivandrum" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Vizag" i]), .thing[data-subreddit="Vizag" i]
+
+! Movies, celebrities, exams and memes
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/kollywood" i]), .thing[data-subreddit="kollywood" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/tollywood" i]), .thing[data-subreddit="tollywood" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MalayalamMovies" i]), .thing[data-subreddit="MalayalamMovies" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/InstaCelebsGossip" i]), .thing[data-subreddit="InstaCelebsGossip" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SaimanSays" i]), .thing[data-subreddit="SaimanSays" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/JEENEETards" i]), .thing[data-subreddit="JEENEETards" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Btechtards" i]), .thing[data-subreddit="Btechtards" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/UPSC" i]), .thing[data-subreddit="UPSC" i]
