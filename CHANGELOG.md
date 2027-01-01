@@ -2,6 +2,20 @@
 
 Format: [Better Changelogs](https://github.com/NullAngst/Better_Changelogs)
 
+## 2027.01.01 - Filipino subreddit list, more subreddits in every Reddit topic list
+
+* Added a list that hides Filipino subreddits, including r/KanalHumor and r/MayNagComment.
+* Added r/MechanicalPandey and about 150 more to the Indian list, and name patterns for the big cities, states, languages and film industries.
+* Added the big Indian languages, more cities, and the words lakh and crore to the title keywords in the Indian list.
+* Added r/aivideos, r/aiArt and about 70 more to the AI list. It now hides any subreddit that starts or ends with AI in capitals, except the AITA ones.
+* Added r/traaaaaaaaaaaansbians and the subreddits named like it to the LGBT list.
+* Added missing subreddits to every other Reddit topic list. Memes, sports and places outside the US got the most.
+* Changed r/Philippines, r/AskPH and the other Filipino subreddits to be in the new list only. If you had the list of places outside the US for those, add the new one.
+* Fixed the gacha list hiding r/gigachad.
+* Fixed the Indian list hiding posts from r/indianajones, r/IndianaUniversity and r/IndianCountry.
+
+Why: The lists were built from the biggest subreddits only, so smaller ones that still reach the popular feed got through.
+
 ## 2026.12.31 - Star sign and LGBT subreddit lists
 
 * Added a list that hides star sign, astrology, tarot, manifesting and personality type subreddits.

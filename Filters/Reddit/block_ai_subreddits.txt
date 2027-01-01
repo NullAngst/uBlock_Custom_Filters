@@ -8,16 +8,9 @@
 ! the name in BOTH places.
 
 ! OpenAI
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPT" i]), .thing[data-subreddit="ChatGPT" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPTPro" i]), .thing[data-subreddit="ChatGPTPro" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPTCoding" i]), .thing[data-subreddit="ChatGPTCoding" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatGPTPromptGenius" i]), .thing[data-subreddit="ChatGPTPromptGenius" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/OpenAI" i]), .thing[data-subreddit="OpenAI" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SoraAi" i]), .thing[data-subreddit="SoraAi" i]
 
 ! Anthropic
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ClaudeAI" i]), .thing[data-subreddit="ClaudeAI" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ClaudeCode" i]), .thing[data-subreddit="ClaudeCode" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Anthropic" i]), .thing[data-subreddit="Anthropic" i]
 
 ! Google
@@ -31,11 +24,44 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DeepSeek" i]), 
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/perplexity_ai" i]), .thing[data-subreddit="perplexity_ai" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CharacterAI" i]), .thing[data-subreddit="CharacterAI" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SillyTavernAI" i]), .thing[data-subreddit="SillyTavernAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChaiApp" i]), .thing[data-subreddit="ChaiApp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CharacterAIrevolution" i]), .thing[data-subreddit="CharacterAIrevolution" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CAIRevolution" i]), .thing[data-subreddit="CAIRevolution" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChatbotRefugees" i]), .thing[data-subreddit="ChatbotRefugees" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/polybuzz" i]), .thing[data-subreddit="polybuzz" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FuckPolyBuzz" i]), .thing[data-subreddit="FuckPolyBuzz" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/nostalgiai" i]), .thing[data-subreddit="nostalgiai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ThroughTheVeil" i]), .thing[data-subreddit="ThroughTheVeil" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/BeyondThePromptAI" i]), .thing[data-subreddit="BeyondThePromptAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/replika" i]), .thing[data-subreddit="replika" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/mercor_ai" i]), .thing[data-subreddit="mercor_ai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/micro1_ai" i]), .thing[data-subreddit="micro1_ai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/bing" i]), .thing[data-subreddit="bing" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NovelAi" i]), .thing[data-subreddit="NovelAi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/VeniceAI_uncensored" i]), .thing[data-subreddit="VeniceAI_uncensored" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ourdream_ai" i]), .thing[data-subreddit="ourdream_ai" i]
 
 ! Coding with AI
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GithubCopilot" i]), .thing[data-subreddit="GithubCopilot" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cursor" i]), .thing[data-subreddit="cursor" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/vibecoding" i]), .thing[data-subreddit="vibecoding" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/codex" i]), .thing[data-subreddit="codex" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/opencode" i]), .thing[data-subreddit="opencode" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/opencodeCLI" i]), .thing[data-subreddit="opencodeCLI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/openclaw" i]), .thing[data-subreddit="openclaw" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/clawdbot" i]), .thing[data-subreddit="clawdbot" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/hermesagent" i]), .thing[data-subreddit="hermesagent" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PiCodingAgent" i]), .thing[data-subreddit="PiCodingAgent" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/google_antigravity" i]), .thing[data-subreddit="google_antigravity" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/windsurf" i]), .thing[data-subreddit="windsurf" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/replit" i]), .thing[data-subreddit="replit" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/n8n_ai_agents" i]), .thing[data-subreddit="n8n_ai_agents" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aigamedev" i]), .thing[data-subreddit="aigamedev" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aipromptprogramming" i]), .thing[data-subreddit="aipromptprogramming" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LLMDevs" i]), .thing[data-subreddit="LLMDevs" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LangChain" i]), .thing[data-subreddit="LangChain" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/mcp" i]), .thing[data-subreddit="mcp" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MCPservers" i]), .thing[data-subreddit="MCPservers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/modelcontextprotocol" i]), .thing[data-subreddit="modelcontextprotocol" i]
 
 ! General. ArtificialInteligence is spelled that way on Reddit, so leave the typo.
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/singularity" i]), .thing[data-subreddit="singularity" i]
@@ -46,26 +72,59 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ArtificialIntel
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MachineLearning" i]), .thing[data-subreddit="MachineLearning" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AI_Agents" i]), .thing[data-subreddit="AI_Agents" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PromptEngineering" i]), .thing[data-subreddit="PromptEngineering" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LargeLanguageModels" i]), .thing[data-subreddit="LargeLanguageModels" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LLM" i]), .thing[data-subreddit="LLM" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aiagents" i]), .thing[data-subreddit="aiagents" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AgentsOfAI" i]), .thing[data-subreddit="AgentsOfAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AiAutomations" i]), .thing[data-subreddit="AiAutomations" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AiForSmallBusiness" i]), .thing[data-subreddit="AiForSmallBusiness" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ai_trading" i]), .thing[data-subreddit="ai_trading" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aifreeforever" i]), .thing[data-subreddit="aifreeforever" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GenAiApps" i]), .thing[data-subreddit="GenAiApps" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GeminiNotebookLM" i]), .thing[data-subreddit="GeminiNotebookLM" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Gemini_Notebook" i]), .thing[data-subreddit="Gemini_Notebook" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/promptingmagic" i]), .thing[data-subreddit="promptingmagic" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/HustleGPT" i]), .thing[data-subreddit="HustleGPT" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/UncensoredAIlounge" i]), .thing[data-subreddit="UncensoredAIlounge" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ArtificialNtelligence" i]), .thing[data-subreddit="ArtificialNtelligence" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PromptDesign" i]), .thing[data-subreddit="PromptDesign" i]
 
 ! Running models locally
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LocalLLaMA" i]), .thing[data-subreddit="LocalLLaMA" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LocalLLM" i]), .thing[data-subreddit="LocalLLM" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ollama" i]), .thing[data-subreddit="ollama" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/unsloth" i]), .thing[data-subreddit="unsloth" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/KoboldAI" i]), .thing[data-subreddit="KoboldAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ZaiGLM" i]), .thing[data-subreddit="ZaiGLM" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MistralAI" i]), .thing[data-subreddit="MistralAI" i]
 
 ! Images, video and music
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/StableDiffusion" i]), .thing[data-subreddit="StableDiffusion" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/comfyui" i]), .thing[data-subreddit="comfyui" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/midjourney" i]), .thing[data-subreddit="midjourney" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aiArt" i]), .thing[data-subreddit="aiArt" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DefendingAIArt" i]), .thing[data-subreddit="DefendingAIArt" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aiwars" i]), .thing[data-subreddit="aiwars" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aivideo" i]), .thing[data-subreddit="aivideo" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SunoAI" i]), .thing[data-subreddit="SunoAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/dalle2" i]), .thing[data-subreddit="dalle2" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/weirddalle" i]), .thing[data-subreddit="weirddalle" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/deepdream" i]), .thing[data-subreddit="deepdream" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MediaSynthesis" i]), .thing[data-subreddit="MediaSynthesis" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/leonardoai" i]), .thing[data-subreddit="leonardoai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/civitai" i]), .thing[data-subreddit="civitai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/meshyai" i]), .thing[data-subreddit="meshyai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/nanobanana" i]), .thing[data-subreddit="nanobanana" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/nanobanana2pro" i]), .thing[data-subreddit="nanobanana2pro" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aifilmmaking" i]), .thing[data-subreddit="aifilmmaking" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aihistoricalart" i]), .thing[data-subreddit="aihistoricalart" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aiMusic" i]), .thing[data-subreddit="aiMusic" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SlayAi" i]), .thing[data-subreddit="SlayAi" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/poisonai" i]), .thing[data-subreddit="poisonai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/GenAIGallery" i]), .thing[data-subreddit="GenAIGallery" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/runwayml" i]), .thing[data-subreddit="runwayml" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/HiggsfieldAI" i]), .thing[data-subreddit="HiggsfieldAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Seedance_AI" i]), .thing[data-subreddit="Seedance_AI" i]
 
 ! Making fun of AI, or against it. These get hidden too, since they mostly repost AI
 ! pictures and videos.
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/antiai" i]), .thing[data-subreddit="antiai" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/antiaiart" i]), .thing[data-subreddit="antiaiart" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ArtistHate" i]), .thing[data-subreddit="ArtistHate" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Ai_art_is_not_art" i]), .thing[data-subreddit="Ai_art_is_not_art" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FuckAI" i]), .thing[data-subreddit="FuckAI" i]
@@ -81,6 +140,19 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PoisonFountain"
 ! Any name that contains "facebookai" or "aislop", like r/FacebookAIslop and r/aislop.
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="facebookai" i]), .thing[data-subreddit*="facebookai" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="aislop" i]), .thing[data-subreddit*="aislop" i]
+
+! Any name that starts or ends with AI in capitals, and any name that contains the name of
+! a big AI product. AITA and AITAH, the "Am I the asshole" subreddits, are left alone.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name$="AI"]:not([subreddit-prefixed-name*="KAI"], [subreddit-prefixed-name*="SAI"], [subreddit-prefixed-name*="BAI"], [subreddit-prefixed-name*="HAI"], [subreddit-prefixed-name*="RixAI"], [subreddit-prefixed-name*="RialtoAI"], [subreddit-prefixed-name*="KizunaAI"])), .thing[data-subreddit$="AI"]:not([data-subreddit*="KAI"], [data-subreddit*="SAI"], [data-subreddit*="BAI"], [data-subreddit*="HAI"], [data-subreddit*="RixAI"], [data-subreddit*="RialtoAI"], [data-subreddit*="KizunaAI"])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/AI"]:not([subreddit-prefixed-name*="AITA"], [subreddit-prefixed-name*="AITH"], [subreddit-prefixed-name*="AITI"], [subreddit-prefixed-name*="AITX"], [subreddit-prefixed-name*="AITp"], [subreddit-prefixed-name="r/AIO"], [subreddit-prefixed-name="r/AIM"], [subreddit-prefixed-name*="AIMC"], [subreddit-prefixed-name*="AIB"], [subreddit-prefixed-name*="AIDK"], [subreddit-prefixed-name*="AIDO"], [subreddit-prefixed-name*="AIDS"], [subreddit-prefixed-name*="AIFC"], [subreddit-prefixed-name*="AIII"], [subreddit-prefixed-name*="AIIT"], [subreddit-prefixed-name*="AIIM"], [subreddit-prefixed-name*="AIPCT"], [subreddit-prefixed-name*="AIR"])), .thing[data-subreddit^="AI"]:not([data-subreddit*="AITA"], [data-subreddit*="AITH"], [data-subreddit*="AITI"], [data-subreddit*="AITX"], [data-subreddit*="AITp"], [data-subreddit="AIO"], [data-subreddit="AIM"], [data-subreddit*="AIMC"], [data-subreddit*="AIB"], [data-subreddit*="AIDK"], [data-subreddit*="AIDO"], [data-subreddit*="AIDS"], [data-subreddit*="AIFC"], [data-subreddit*="AIII"], [data-subreddit*="AIIT"], [data-subreddit*="AIIM"], [data-subreddit*="AIPCT"], [data-subreddit*="AIR"])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="aivideo" i]:not([subreddit-prefixed-name*="hentaivideo" i])), .thing[data-subreddit*="aivideo" i]:not([data-subreddit*="hentaivideo" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="aiart" i]:not([subreddit-prefixed-name*="hentaiart" i])), .thing[data-subreddit*="aiart" i]:not([data-subreddit*="hentaiart" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="chatgpt" i]), .thing[data-subreddit*="chatgpt" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="claude" i]:not([subreddit-prefixed-name*="claudet" i])), .thing[data-subreddit*="claude" i]:not([data-subreddit*="claudet" i])
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="openai" i]), .thing[data-subreddit*="openai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="vibecod" i]), .thing[data-subreddit*="vibecod" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="janitorai" i]), .thing[data-subreddit*="janitorai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="stablediffusion" i]), .thing[data-subreddit*="stablediffusion" i]
 
 ! Asking if something is AI
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RealOrAI" i]), .thing[data-subreddit="RealOrAI" i]

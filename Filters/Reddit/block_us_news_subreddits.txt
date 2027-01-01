@@ -17,9 +17,17 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/breakingnews" i
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Full_news" i]), .thing[data-subreddit="Full_news" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/qualitynews" i]), .thing[data-subreddit="qualitynews" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/UpliftingNews" i]), .thing[data-subreddit="UpliftingNews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/UnderReportedNews" i]), .thing[data-subreddit="UnderReportedNews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TopTrendingNewsUSA" i]), .thing[data-subreddit="TopTrendingNewsUSA" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NoFilterNews" i]), .thing[data-subreddit="NoFilterNews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NewsD" i]), .thing[data-subreddit="NewsD" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/LegalNews" i]), .thing[data-subreddit="LegalNews" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Foodforthought" i]), .thing[data-subreddit="Foodforthought" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TrueReddit" i]), .thing[data-subreddit="TrueReddit" i]
 
 ! Odd news
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/nottheonion" i]), .thing[data-subreddit="nottheonion" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NewsOfTheStupid" i]), .thing[data-subreddit="NewsOfTheStupid" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/offbeat" i]), .thing[data-subreddit="offbeat" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FloridaMan" i]), .thing[data-subreddit="FloridaMan" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/goodnews" i]), .thing[data-subreddit="goodnews" i]

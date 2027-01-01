@@ -7,6 +7,7 @@
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="idiotsin" i]), .thing[data-subreddit*="idiotsin" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="dashcam" i]), .thing[data-subreddit*="dashcam" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="fightporn" i]), .thing[data-subreddit*="fightporn" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name^="r/idiots" i]), .thing[data-subreddit^="idiots" i]
 
 ! One subreddit per line, matched on its exact name. Each line covers new and old Reddit.
 ! To stop hiding a subreddit, delete its line. To add one, copy a line and change
@@ -24,16 +25,26 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/instant_regret"
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SweatyPalms" i]), .thing[data-subreddit="SweatyPalms" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TerrifyingAsFuck" i]), .thing[data-subreddit="TerrifyingAsFuck" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/OSHA" i]), .thing[data-subreddit="OSHA" i]
-reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Idiotswithguns" i]), .thing[data-subreddit="Idiotswithguns" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/HardcoreNature" i]), .thing[data-subreddit="HardcoreNature" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/natureismetal" i]), .thing[data-subreddit="natureismetal" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/holdmybeer" i]), .thing[data-subreddit="holdmybeer" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/holdmycosmo" i]), .thing[data-subreddit="holdmycosmo" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ThatLookedExpensive" i]), .thing[data-subreddit="ThatLookedExpensive" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MomentsBeforeDisaster" i]), .thing[data-subreddit="MomentsBeforeDisaster" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/QuedasDeMotoBR" i]), .thing[data-subreddit="QuedasDeMotoBR" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/tooktoomuch" i]), .thing[data-subreddit="tooktoomuch" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Chiraqology" i]), .thing[data-subreddit="Chiraqology" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ChiraqoIogy" i]), .thing[data-subreddit="ChiraqoIogy" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DrillandBop" i]), .thing[data-subreddit="DrillandBop" i]
 
 ! Driving
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Roadcam" i]), .thing[data-subreddit="Roadcam" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MildlyBadDrivers" i]), .thing[data-subreddit="MildlyBadDrivers" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Shitty_Car_Mods" i]), .thing[data-subreddit="Shitty_Car_Mods" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CantParkThereMate" i]), .thing[data-subreddit="CantParkThereMate" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/CyclistsWithCameras" i]), .thing[data-subreddit="CyclistsWithCameras" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/badparking" i]), .thing[data-subreddit="badparking" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Bad_Cop_No_Donut" i]), .thing[data-subreddit="Bad_Cop_No_Donut" i]
 
 ! Gore and death
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/MedicalGore" i]), .thing[data-subreddit="MedicalGore" i]
@@ -43,3 +54,5 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DINgore" i]), .
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FiftyFifty" i]), .thing[data-subreddit="FiftyFifty" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/TrueCrimeDiscussion" i]), .thing[data-subreddit="TrueCrimeDiscussion" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/911archive" i]), .thing[data-subreddit="911archive" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/NarcoFootageMexico" i]), .thing[data-subreddit="NarcoFootageMexico" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/serialkillers" i]), .thing[data-subreddit="serialkillers" i]
