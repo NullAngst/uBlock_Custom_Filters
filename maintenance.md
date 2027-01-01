@@ -21,22 +21,24 @@ Last checked: not yet
 3. Do the same with https://old.reddit.com/r/nba. It should have no posts either.
 4. Scroll r/popular for a few pages with all the lists on. Add a line for any subreddit that got through.
 5. Scroll your Reddit home feed. There should be no promoted posts and no "Because you've shown interest in" posts.
-6. Compare the subreddit lists to the current big subreddits in https://github.com/JeffreyCA/subreddits, in `popular.txt`. Add the new ones that fit a topic.
-7. Search YouTube for "reaction". There should be no Shorts, and nearly no results.
-8. Search Google for "how do heat pumps work". There should be no AI Overview, and the normal results should all be there.
-9. Search Google for "living room ideas". There should be no Pinterest results.
-10. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
-11. Open the Steam page of a game you know discloses AI. The title should be red.
-12. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
-13. Sign out of Stack Overflow and open https://stackoverflow.com with the sign-in popup list on. No Google popup should appear in the corner.
-14. Open the login page there. The Google login button should still show up and work.
-15. Open each project and each raw address under "Lists by other people" in `README.md`. The address should show a plain text list, and the project should still be getting updates. Huge AI Blocklist had none between October 2025 and December 2026, so replace it if you find a newer one. If an address is dead, remove it.
-16. Change the "Last checked" date at the top.
+6. Sign out, or use a private window, and open https://www.reddit.com with only the suggested and promoted posts lists on. The feed should still be full of posts.
+7. Compare the subreddit lists to the current big subreddits in https://github.com/JeffreyCA/subreddits, in `popular.txt`. Add the new ones that fit a topic.
+8. Search YouTube for "reaction". There should be no Shorts, and nearly no results.
+9. Search Google for "how do heat pumps work". There should be no AI Overview, and the normal results should all be there.
+10. Search Google for "living room ideas". There should be no Pinterest results.
+11. Search Amazon for "usb c cable". There should be no result marked "Sponsored", and no Rufus button.
+12. Open the Steam page of a game you know discloses AI. The title should be red.
+13. Open a popular post on X. Replies with a blue check should be gone, and the post itself should still be there.
+14. Sign out of Stack Overflow and open https://stackoverflow.com with the sign-in popup list on. No Google popup should appear in the corner.
+15. Open the login page there. The Google login button should still show up and work.
+16. Open each project and each raw address under "Lists by other people" in `README.md`. The address should show a plain text list, and the project should still be getting updates. Huge AI Blocklist had none between October 2025 and December 2026, so replace it if you find a newer one. If an address is dead, remove it.
+17. Change the "Last checked" date at the top.
 
 ## If something is wrong
 
 * A list does nothing: the layout changed. Right-click something that should be hidden, choose Inspect, and compare the names around it to the rule.
 * You can't work out the new names: look at how others did it. [FrontFilter](https://github.com/fabiomolignoni/FrontFilter) covers Reddit, [Control Panel for YouTube](https://github.com/insin/control-panel-for-youtube) and [Control Panel for Twitter](https://github.com/insin/control-panel-for-twitter) cover YouTube and X, [Google AI Overviews Blocker](https://github.com/zbarnz/Google_AI_Overviews_Blocker) covers Google, and [EasyList](https://github.com/easylist/easylist) covers Amazon.
+* A whole feed is empty: one list is hiding every post. Untick the Reddit lists one at a time until the posts come back, starting with suggested and promoted posts.
 * One subreddit gets through: check its spelling on Reddit, then add or fix its line.
 * A subreddit is hidden that shouldn't be: delete its line. If a word in its name caught it, add it to a `:not(...)` the way passport is in the "sports" rule.
 * A post or video is wrongly hidden by a title rule: a keyword is too broad. Remove it, or put `\b` on both sides so it only matches as a whole word.
