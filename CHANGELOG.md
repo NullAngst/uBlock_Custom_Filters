@@ -2,6 +2,12 @@
 
 Format: [Better Changelogs](https://github.com/NullAngst/Better_Changelogs)
 
+## 2027.01.01 - Indian videos list for YouTube
+
+* Added a list that hides Indian videos and channels on YouTube, in search, on the home page and next to a video. It goes by the script, by Hindi written in English letters, and by words in the title or channel name.
+
+Why: A search for the band Nirvana turned up Hindi horror stories and Odisha job videos.
+
 ## 2027.01.01 - Filipino subreddit list, more subreddits in every Reddit topic list
 
 * Added a list that hides Filipino subreddits, including r/KanalHumor and r/MayNagComment.

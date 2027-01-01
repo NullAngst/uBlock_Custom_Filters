@@ -52,6 +52,7 @@ These hide clutter on any subreddit:
 * [block_ai_videos](Filters/YouTube/block_ai_videos.txt): videos that say they are AI in the title.
 * [block_sports](Filters/YouTube/block_sports.txt): sports videos.
 * [block_reaction_videos](Filters/YouTube/block_reaction_videos.txt): reaction and "first time watching" videos.
+* [block_indian_videos](Filters/YouTube/block_indian_videos.txt): Indian videos and channels. It looks for Indian scripts like Hindi and Tamil, Hindi written in English letters, and words like "Bollywood" in the title or channel name.
 
 ### Google
 
@@ -179,6 +180,7 @@ https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Y
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/YouTube/block_ai_videos.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/YouTube/block_sports.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/YouTube/block_reaction_videos.txt
+https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/YouTube/block_indian_videos.txt
 ```
 
 ### Google addresses

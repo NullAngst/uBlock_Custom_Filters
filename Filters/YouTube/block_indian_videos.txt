@@ -1,0 +1,23 @@
+! Title: YouTube: Block Indian Videos
+! Description: Hides Indian videos and channels in YouTube search, on the home page and next to a video
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! Anything written in an Indian script: Hindi, Marathi, Bengali, Punjabi, Gujarati, Odia,
+! Tamil, Telugu, Kannada or Malayalam. This checks the title, the channel, the description
+! and YouTube's summary, since YouTube translates a lot of these titles to English. It
+! takes two characters in a row, so the look of disapproval face doesn't count.
+www.youtube.com##:is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-channel-renderer, #related yt-lockup-view-model, ytd-search yt-lockup-view-model, ytm-shorts-lockup-view-model):has-text(/[\u0900-\u0D7F]{2}/)
+
+! Hindi written in English letters, like "kya hai" or "jaagta hai". This checks the chapter
+! names too, since those usually don't get translated.
+www.youtube.com##:is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-channel-renderer, #related yt-lockup-view-model, ytd-search yt-lockup-view-model, ytm-shorts-lockup-view-model):has-text(/\b(?:kya|yeh?|woh?|kaun|kahan?|nahin?|sach|raha|rahi|gaya|gayi|liye|[a-z]+t[aei]) hain?\b/i)
+
+! Words in the title or the channel name. Indiana, Indian motorcycles, the Cleveland
+! Indians and a few others are left alone. To add a word, put |word after kolkata.
+www.youtube.com##:is(ytd-rich-item-renderer, ytd-video-renderer, ytd-compact-video-renderer, ytd-channel-renderer, #related yt-lockup-view-model, ytd-search yt-lockup-view-model, ytm-shorts-lockup-view-model):has(:is(h3, ytd-channel-name):has-text(/(?<!american |cleveland )india(?!n[ -]?(?:head|summer|motorcycle|scout|chief|larry|reservation|burial|country|ocean|river|creek|wells)|na(?:\b|_|ns?\b|polis|jones|hoosier|univ)|[. ]arie)|(?<!be)hindi(?!e)|hinglish|bollywood|tollywood|kollywood|mollywood|tamil|telugu|malayalam|kannada|marathi|punjabi|bhojpuri|haryanvi|gujarati|bengali|odisha|assamese|\b(?:bangla|odia|urdu|bhajan|sarkari|lakhs?|crores?)\b|\bdesi\b(?! (?:arnaz|lydic))|delhi|mumbai|bengaluru|bangalore|hyderabad|chennai|kolkata|\bgovt jobs?\b|\bupsc\b|\bosss?c\b|\bssc (?:cgl|chsl|gd|mts)\b|\brrb ?(?:ntpc|group|alp)|\bjee (?:mains?|adv)|\bneet (?:ug|pg|20)|\b(?:kaise|nahin?|kahani(?:yan?|yaan)?|(?:kya|raha|rahi|gaya|gayi|[a-z]+t[aei]) hain?)\b/i))
+
+! Phone site
+m.youtube.com##:is(ytm-video-with-context-renderer, ytm-rich-item-renderer, ytm-compact-playlist-renderer, ytm-compact-channel-renderer, ytm-shorts-lockup-view-model):has-text(/[\u0900-\u0D7F]{2}/)
+m.youtube.com##:is(ytm-video-with-context-renderer, ytm-rich-item-renderer, ytm-compact-playlist-renderer, ytm-compact-channel-renderer, ytm-shorts-lockup-view-model):has-text(/\b(?:kya|yeh?|woh?|kaun|kahan?|nahin?|sach|raha|rahi|gaya|gayi|liye|[a-z]+t[aei]) hain?\b/i)
+m.youtube.com##:is(ytm-video-with-context-renderer, ytm-rich-item-renderer, ytm-compact-playlist-renderer, ytm-compact-channel-renderer, ytm-shorts-lockup-view-model):has(:is(h3, h4):has-text(/(?<!american |cleveland )india(?!n[ -]?(?:head|summer|motorcycle|scout|chief|larry|reservation|burial|country|ocean|river|creek|wells)|na(?:\b|_|ns?\b|polis|jones|hoosier|univ)|[. ]arie)|(?<!be)hindi(?!e)|hinglish|bollywood|tollywood|kollywood|mollywood|tamil|telugu|malayalam|kannada|marathi|punjabi|bhojpuri|haryanvi|gujarati|bengali|odisha|assamese|\b(?:bangla|odia|urdu|bhajan|sarkari|lakhs?|crores?)\b|\bdesi\b(?! (?:arnaz|lydic))|delhi|mumbai|bengaluru|bangalore|hyderabad|chennai|kolkata|\bgovt jobs?\b|\bupsc\b|\bosss?c\b|\bssc (?:cgl|chsl|gd|mts)\b|\brrb ?(?:ntpc|group|alp)|\bjee (?:mains?|adv)|\bneet (?:ug|pg|20)|\b(?:kaise|nahin?|kahani(?:yan?|yaan)?|(?:kya|raha|rahi|gaya|gayi|[a-z]+t[aei]) hain?)\b/i))
