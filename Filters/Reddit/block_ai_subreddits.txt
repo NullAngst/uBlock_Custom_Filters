@@ -61,3 +61,33 @@ reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DefendingAIArt"
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aiwars" i]), .thing[data-subreddit="aiwars" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/aivideo" i]), .thing[data-subreddit="aivideo" i]
 reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/SunoAI" i]), .thing[data-subreddit="SunoAI" i]
+
+! Making fun of AI, or against it. These get hidden too, since they mostly repost AI
+! pictures and videos.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/antiai" i]), .thing[data-subreddit="antiai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/antiaiart" i]), .thing[data-subreddit="antiaiart" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ArtistHate" i]), .thing[data-subreddit="ArtistHate" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Ai_art_is_not_art" i]), .thing[data-subreddit="Ai_art_is_not_art" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/FuckAI" i]), .thing[data-subreddit="FuckAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/fuck_ai_slop" i]), .thing[data-subreddit="fuck_ai_slop" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/stupidAI" i]), .thing[data-subreddit="stupidAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/clankers" i]), .thing[data-subreddit="clankers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/cogsuckers" i]), .thing[data-subreddit="cogsuckers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitAIBrosSay" i]), .thing[data-subreddit="ShitAIBrosSay" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ShitAiRageBaitersSay" i]), .thing[data-subreddit="ShitAiRageBaitersSay" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AIDangers" i]), .thing[data-subreddit="AIDangers" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/PoisonFountain" i]), .thing[data-subreddit="PoisonFountain" i]
+
+! Any name that contains "facebookai" or "aislop", like r/FacebookAIslop and r/aislop.
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="facebookai" i]), .thing[data-subreddit*="facebookai" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name*="aislop" i]), .thing[data-subreddit*="aislop" i]
+
+! Asking if something is AI
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/RealOrAI" i]), .thing[data-subreddit="RealOrAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/isthisAI" i]), .thing[data-subreddit="isthisAI" i]
+
+! More for and against AI
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/DefendingAI" i]), .thing[data-subreddit="DefendingAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/ProAI" i]), .thing[data-subreddit="ProAI" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/Pro_Ai_Art" i]), .thing[data-subreddit="Pro_Ai_Art" i]
+reddit.com##article:has(shreddit-post[subreddit-prefixed-name="r/AIWarsButBetter" i]), .thing[data-subreddit="AIWarsButBetter" i]

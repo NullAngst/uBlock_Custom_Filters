@@ -12,7 +12,7 @@ Filter lists for uBlock Origin that hide posts you don't want to see, for anyone
 They're in [Filters/Reddit](Filters/Reddit), and you can use any mix of them.
 
 * [Block Indian Sub-Reddits](Filters/Reddit/block_indian_subreddits.txt): hides any post that mentions India, Bollywood or a big Indian city, plus a set of Indian subreddits by name. This one reads post titles, so it reaches into every subreddit.
-* [Block AI Sub-Reddits](Filters/Reddit/block_ai_subreddits.txt): hides AI subreddits by name. A post somewhere else that mentions ChatGPT stays.
+* [Block AI Sub-Reddits](Filters/Reddit/block_ai_subreddits.txt): hides AI subreddits by name, including the ones that make fun of AI, since those mostly repost it. A post somewhere else that mentions ChatGPT stays.
 * [Block Sports Sub-Reddits](Filters/Reddit/block_sports_subreddits.txt): hides major sports, leagues, team subreddits, city sports subreddits, betting, fantasy leagues and trading cards.
 
 ## Install
@@ -54,3 +54,7 @@ To keep a list as it is and only let one subreddit back in, add its line to "My 
 
 * [CHANGELOG.md](CHANGELOG.md): what changed in each update
 * [maintenance.md](maintenance.md): what to check every couple of months
+
+## License
+
+CC0 1.0, which puts the lists in the public domain. Use them, change them or add them to your own list, with no credit needed. The full text is in [LICENSE](LICENSE).
