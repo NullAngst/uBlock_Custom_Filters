@@ -2,6 +2,13 @@
 
 Format: [Better Changelogs](https://github.com/NullAngst/Better_Changelogs)
 
+## 2026.12.31 - Star sign and LGBT subreddit lists
+
+* Added a list that hides star sign, astrology, tarot, manifesting and personality type subreddits.
+* Added a list that hides LGBT subreddits.
+
+Why: Neither topic was covered, and both have a lot of small subreddits that are slow to mute one at a time.
+
 ## 2026.12.31 - Reddit sign-up panel, Popular Communities
 
 * Added the big sign-up panel on the left side of Reddit to the extras list. It only shows when signed out.

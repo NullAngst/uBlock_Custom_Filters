@@ -34,6 +34,8 @@ Filter lists for uBlock Origin that hide posts, videos and clutter you don't wan
 * [block_sports_subreddits](Filters/Reddit/block_sports_subreddits.txt): sports, leagues, teams, city sports, betting, fantasy leagues and trading cards.
 * [block_ai_subreddits](Filters/Reddit/block_ai_subreddits.txt): AI, including the subreddits that make fun of it, since those mostly repost it.
 * [block_indian_subreddits](Filters/Reddit/block_indian_subreddits.txt): India. This one also reads post titles, so it hides any post that mentions India, Bollywood or a big Indian city.
+* [block_astrology_subreddits](Filters/Reddit/block_astrology_subreddits.txt): star signs, astrology, tarot, manifesting and personality types like MBTI.
+* [block_lgbt_subreddits](Filters/Reddit/block_lgbt_subreddits.txt): LGBT subreddits.
 * [block_us_places_subreddits](Filters/Reddit/block_us_places_subreddits.txt): US states and cities. Delete the lines for where you live if you still want those.
 * [block_world_places_subreddits](Filters/Reddit/block_world_places_subreddits.txt): countries and cities outside the US.
 
@@ -159,6 +161,8 @@ https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/R
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_sports_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_ai_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_indian_subreddits.txt
+https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_astrology_subreddits.txt
+https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_lgbt_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_us_places_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_world_places_subreddits.txt
 https://raw.githubusercontent.com/NullAngst/uBlock_Custom_Filters/main/Filters/Reddit/block_promoted_posts.txt
