@@ -1,0 +1,33 @@
+! Title: Popups: Block Sign-In Popups
+! Description: Hides the "Sign in with Google" popup on every site, and the sign-up walls on a few big ones
+! Expires: 1 day
+! Homepage: https://github.com/NullAngst/uBlock_Custom_Filters
+
+! "Sign in with Google" popup in the corner of other sites. Only the popup uses this
+! address, so the normal "Sign in with Google" buttons on login pages still work.
+||accounts.google.com/gsi/iframe$subdocument
+! The box around it, which some sites leave behind empty
+###credential_picker_container
+###credential_picker_iframe
+
+! The same kind of popup from Yandex
+||autofill.yandex.ru^$third-party
+
+! LinkedIn, when you open a post or profile without an account
+linkedin.com###public_post_contextual-sign-in
+linkedin.com##.contextual-sign-in-modal
+
+! X, the "Don't miss what's happening" bar at the bottom
+x.com,twitter.com##[data-testid="BottomBar"]
+
+! Pinterest
+pinterest.*##[data-test-id^="fullPageSignupModal"]
+pinterest.*##[data-test-id="giftWrap"]
+
+! Quora. The second line gives back scrolling and the last one removes the blur.
+quora.com##[id$="_signup_wall_wrapper"]
+quora.com##.signup_wall_prevent_scroll:style(position: static !important; overflow: auto !important;)
+quora.com##.signup_wall_prevent_scroll :is(#root, #page_wrapper, .PageWrapper):style(filter: none !important;)
+
+! Stack Overflow and its sister sites
+stackoverflow.com,stackexchange.com,superuser.com,serverfault.com,askubuntu.com,mathoverflow.net##.js-dismissable-hero
